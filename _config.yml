@@ -1,0 +1,10 @@
+# このファイルは PhotoFrame（ReusePhotoFrame）の scripts/publish_docs.py が作る。手で直さない
+title: ReusePhotoFrame
+lang: ja
+theme: jekyll-theme-primer
+markdown: kramdown
+kramdown:
+  input: GFM
+  auto_ids: false
+exclude:
+  - README.md
