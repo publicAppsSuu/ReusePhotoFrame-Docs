@@ -1,6 +1,9 @@
 ---
 title: プライバシーポリシー
+lang: ja
 ---
+
+**日本語** · [English](../en/privacy-policy/) · [Deutsch](../de/privacy-policy/) · [Français](../fr/privacy-policy/) · [Español](../es/privacy-policy/) · [Italiano](../it/privacy-policy/) · [Português](../pt/privacy-policy/)
 
 # プライバシーポリシー
 {: id="プライバシーポリシー"}
