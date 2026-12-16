@@ -8,9 +8,9 @@ lang: fr
 # ReusePhotoFrame Mode d’emploi
 {: id="reusephotoframe-mode-demploi"}
 
-- Concerne : appli 0.3.0 (en développement)
+- Concerne : appli 0.3.1 (en développement)
 - Last Update: 2026-12-10
-- Captures d’écran : prises sur une tablette Android 9 (une sur une tablette Android 4.3), langue de l’appareil réglée sur le français. Les couleurs et les formes varient légèrement selon la version d’Android et le modèle. Les photos et dossiers montrés (« Samples », « Mountains », « Sea », « Flowers », `nas/photos`, `frame`) sont inventés pour ce mode d’emploi. Dans les lignes dont le nom de dossier est vide, les noms des dossiers du propriétaire de l’appareil ont été effacés
+- Captures d’écran : prises sur une tablette Android 9 (une sur une tablette Android 4.3), langue de l’appareil réglée sur le français. La capture du menu du diaporama a été prise sur un smartphone Android 16 tenu à l’horizontale. Les couleurs et les formes varient légèrement selon la version d’Android et le modèle. Les photos et dossiers montrés (« Samples », « Mountains », « Sea », « Flowers », `nas/photos`, `frame`) sont inventés pour ce mode d’emploi. Dans les lignes dont le nom de dossier est vide, les noms des dossiers du propriétaire de l’appareil ont été effacés
 - Ceci est une traduction du mode d’emploi japonais. En cas de différence, la version japonaise fait foi
 
 Comment utiliser l’appli qui **transforme en cadre photo une tablette Android dont vous ne vous servez plus**.
@@ -55,20 +55,13 @@ Il s’adresse au propriétaire de l’appareil (la personne qui choisit où se 
 ## 2. Installer l’appli
 {: id="2-installer-lappli"}
 
-L’appli n’est pas encore sur le store. Copiez sur l’appareil le fichier APK reçu du développeur (`ReusePhotoFrame-<version>.apk`) et ouvrez-le pour l’installer (copie depuis un ordinateur en USB, réception par e-mail, etc.).
+Installez l’appli depuis le Google Play Store.
 
-1. Dans les « Paramètres » de l’appareil, autorisez l’installation d’applis hors du store
-   - Jusqu’à Android 7 : « Paramètres » → « Sécurité » → activez « Sources inconnues »
-   - À partir d’Android 8 : pour l’appli qui ouvre l’APK (un gestionnaire de fichiers, par exemple), activez « Autoriser cette source »
-2. Ouvrez le fichier APK et touchez « Installer »
+1. Sur l’appareil, ouvrez la [page de ReusePhotoFrame sur Google Play](https://play.google.com/store/apps/details?id=dev.suu400mh.photoframe)
+2. Touchez « Installer »
 3. « **ReusePhotoFrame** » apparaît sur l’écran d’accueil ou dans la liste des applis
 
-Après l’installation, vous pouvez désactiver de nouveau le réglage de l’étape 1.
-
-**Quand une nouvelle version sort**, ouvrez le nouvel APK de la même façon et touchez « Installer ». Elle s’installe par-dessus la version précédente et vos réglages (dossiers choisis, NAS, minuterie, etc.) sont conservés.
-
-- Si « Application non installée » ou un message similaire s’affiche : une version de test reçue du développeur est installée. Désinstallez d’abord l’appli, puis installez (les réglages sont perdus ; choisissez-les à nouveau)
-- **Une appli installée depuis le Google Play Store et une appli installée depuis un fichier APK ne peuvent pas se remplacer l’une l’autre** (elles sont signées avec des clés différentes). Pour passer à la version du store ou revenir à la version APK, désinstallez d’abord l’appli, puis installez (les réglages sont perdus ; choisissez-les à nouveau)
+**Quand une nouvelle version sort**, touchez « Mettre à jour » dans le Google Play Store (sur les appareils où la mise à jour automatique des applis est activée, elle se fait toute seule). Vos réglages (dossiers choisis, NAS, minuterie, etc.) sont conservés.
 
 ## 3. Ouvrir l’appli et l’écran des paramètres
 {: id="3-ouvrir-lappli-et-lécran-des-paramètres"}
@@ -358,12 +351,13 @@ Le sélecteur d’heure (Android 9. Sous Android 4.3, on fait défiler les chiff
 
   | Bouton | Ce qu’il autorise |
   |---|---|
-  | « Superposition sur d’autres applis » | Android 10 et versions ultérieures. Sans cela, l’écran ne s’ouvre pas à l’heure de début (même si l’appli était restée ouverte et que l’écran s’est éteint). Il ne s’ouvre pas non plus à l’allumage de l’appareil |
+  | « Superposition sur d’autres applis » | Android 10 et versions ultérieures. Sans cela, l’écran ne s’ouvre pas à l’heure de début (même si l’appli était restée ouverte et que l’écran s’est éteint). Il ne s’ouvre pas non plus à l’allumage de l’appareil. À partir d’Android 11, le bouton ouvre une liste d’applis : cherchez « ReusePhotoFrame », touchez-la et autorisez-la |
   | « Alarmes et rappels » | Android 12 et versions ultérieures. Le diaporama démarre sans, mais peut avoir quelques minutes de retard |
 
 - **Sur les appareils HUAWEI, HONOR, Xiaomi, OPPO, realme, OnePlus et vivo, quand la minuterie est utilisée, l’écran de la minuterie affiche « Sur ce modèle, les réglages d’économie de batterie peuvent empêcher le diaporama d’apparaître après un redémarrage et l’écran de s’allumer à l’heure de début. Sur l’écran qui s’ouvre, autorisez le lancement automatique de cette appli (sur HUAWEI, dans « Lancement d’application », désactivez l’interrupteur de cette appli, laissez « Lancement automatique » activé et touchez « OK »). Si c’est déjà autorisé, vous pouvez laisser tel quel » avec le bouton « Ouvrir les réglages de lancement automatique »** (voir « Lancement d’application » de HUAWEI ci-dessus). Le bouton ouvre l’écran des réglages de lancement automatique de l’appareil (« Lancement d’application » sur HUAWEI). Autorisez cette appli et revenez à l’écran de la minuterie avec « Retour ». Si l’écran ne peut pas s’ouvrir sur votre modèle, l’écran « Infos sur l’appli » de cette appli s’ouvre à la place ; cherchez-y un élément comme « Batterie »
   - L’appli ne peut pas savoir si vous l’avez autorisé : **le message reste affiché même après l’autorisation**. Si c’est autorisé, vous pouvez laisser tel quel
   - Sur HUAWEI (Android 9), dans la liste « Lancement d’application » qui s’ouvre, désactivez l’interrupteur de « ReusePhotoFrame » (il passe en « Gérer manuellement »), laissez « Lancement automatique » activé dans la fenêtre qui apparaît et touchez « OK »
+  - Sur OPPO (Android 16), le bouton ouvre l’écran « Infos sur l’appli ». Sur le seul appareil essayé, une fois les deux éléments du tableau ci-dessus autorisés, l’écran s’est allumé à l’heure de début et le diaporama est apparu environ 2 minutes après l’allumage de l’appareil, sans qu’il soit nécessaire de changer quoi que ce soit ici
 
 - Sous Android 5.0 et versions ultérieures, quand la minuterie est utilisée, une icône de réveil s’affiche dans la barre d’état (la prochaine heure de début)
 - La minuterie suit l’horloge de l’appareil. Vérifiez que la date, l’heure et le fuseau horaire de l’appareil sont corrects
@@ -381,6 +375,7 @@ Le sélecteur d’heure (Android 9. Sous Android 4.3, on fait défiler les chiff
 
 - S’il n’y a aucun compte Google sur l’appareil, il affiche « Aucun compte Google ne synchronise d’agenda sur cet appareil. Connectez-vous avec un compte Google. Juste après la connexion, attendez un peu que l’agenda se synchronise, puis choisissez à nouveau ». Touchez « Ajouter un compte Google (se connecter) » et connectez-vous
 - **Juste après la connexion, il peut falloir quelques minutes pour que les événements arrivent sur l’appareil (synchronisation).** Si le compte n’apparaît pas dans la liste, attendez un peu, puis touchez « Événements : Désactivés » et choisissez à nouveau
+- **Sur les appareils Android 4.3, il peut être impossible d’ajouter un nouveau compte Google** (sur le seul appareil essayé, la connexion a échoué sur l’écran de connexion d’Android ; 2026-12-10). Les événements d’un compte déjà présent sur l’appareil peuvent être affichés
 - Les événements lus sont ceux arrivés sur l’appareil par **la synchronisation du compte Google de l’appareil**. Cette appli ne va pas les lire sur Internet. Dans « Paramètres » → « Comptes » de l’appareil, vérifiez que la synchronisation de « Agenda » est activée pour ce compte
 - **Les événements ajoutés dans Google Agenda peuvent ne pas arriver d’eux-mêmes sur l’appareil.** Sur les anciennes tablettes, la synchronisation automatique peut être désactivée ou arrêtée depuis longtemps (sur les appareils Android 4.3 et 9 testés, les événements ne sont arrivés qu’après une synchronisation manuelle). Ouvrez « Paramètres » → « Comptes » → « Google » → ce compte, et touchez « Synchroniser maintenant ». Si l’appareil sert de cadre photo, **activez la synchronisation automatique** dans « Paramètres » → « Comptes »
 - Seuls les agendas du compte choisi qui sont « affichés » dans l’appli Google Agenda sont affichés. Pour masquer un agenda, désactivez son affichage dans l’appli d’agenda
@@ -430,7 +425,7 @@ Le cadre en haut à droite affiche des éléments comme ceux-ci.
 | Le diaporama n’apparaît pas le matin (à l’heure de début) | Sous Android 10 et versions ultérieures, vérifiez si l’écran de la minuterie affiche « Pour allumer l’écran à l’heure de début… » et, si oui, touchez le bouton pour l’autoriser. Vérifiez aussi dans l’écran de la minuterie que « Utiliser la minuterie » et ce jour sont cochés, et que l’heure de l’appareil est correcte |
 | Après avoir choisi « Afficher les événements du jour », la liste des comptes ou les événements n’apparaissent pas | Dans « Paramètres » → « Comptes » → « Google », vérifiez que la synchronisation de « Agenda » est activée pour ce compte. Juste après la connexion, attendez quelques minutes et choisissez à nouveau. Si les événements du jour n’apparaissent pas non plus dans l’appli d’agenda, la synchronisation de l’appareil est arrêtée : ouvrez ce compte et touchez « Synchroniser maintenant » (« Événements du jour » au §5). Si les événements apparaissent dans l’appli d’agenda mais pas ici, vérifiez que l’agenda est « affiché » dans l’appli d’agenda |
 | « Impossible d’afficher les événements, car l’autorisation de lire l’agenda manque » s’affiche (Android 6.0 et versions ultérieures) | Touchez de nouveau « Événements : Désactivés », choisissez « Afficher les événements du jour » et touchez « Autoriser ». Si vous aviez choisi « Ne plus demander », autorisez « Agenda » dans « Paramètres » → « Applications » → « ReusePhotoFrame » → « Autorisations » |
-| Les événements n’apparaissent pas sur un ancien appareil (Android 4.x) | La synchronisation de l’agenda du compte Google a fonctionné même sur un appareil Android 4.3 (2026-12-08). Mais si la synchronisation automatique est désactivée, les événements n’arrivent pas. Activez-la dans « Paramètres » → « Comptes », ou touchez « Actualiser » dans le menu de l’appli d’agenda. Vérifiez que les événements du jour sont visibles dans l’appli d’agenda |
+| Les événements n’apparaissent pas sur un ancien appareil (Android 4.x) | La synchronisation de l’agenda du compte Google a fonctionné même sur un appareil Android 4.3 (2026-12-08). Mais si la synchronisation automatique est désactivée, les événements n’arrivent pas. Activez-la dans « Paramètres » → « Comptes », ou touchez « Actualiser » dans le menu de l’appli d’agenda. Vérifiez que les événements du jour sont visibles dans l’appli d’agenda. Si vous ne pouvez pas ajouter de nouveau compte, choisissez-en un déjà présent sur l’appareil (« Événements du jour » au §5) |
 | Le mode d’emploi ou la politique de confidentialité de « À propos de cette appli » ne s’ouvre pas et affiche par exemple « Votre connexion n’est pas privée » (appareils antérieurs à Android 7.1) | Les anciens appareils ne peuvent pas vérifier le certificat du site qui héberge les pages (GitHub Pages) (vérifié avec Chrome sur un appareil Android 4.3 le 2026-12-09. Ce n’est pas un problème de l’appli ; voir l’avertissement affiché avant l’ouverture). Ouvrez les mêmes pages ([Mode d’emploi](https://publicappssuu.github.io/ReusePhotoFrame-Docs/fr/manual/), [Politique de confidentialité](https://publicappssuu.github.io/ReusePhotoFrame-Docs/fr/privacy-policy/)) dans le navigateur d’un smartphone ou d’un ordinateur |
 | Certaines vidéos ne s’affichent pas | Les vidéos que l’appareil ne peut pas lire sont ignorées (§1, §5). Les anciens appareils peuvent ne pas lire les vidéos de smartphones récents (H.265, etc.). Convertissez-les en mp4 H.264 sur un ordinateur, par exemple |
 

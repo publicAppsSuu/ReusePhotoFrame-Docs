@@ -8,9 +8,9 @@ lang: it
 # ReusePhotoFrame Manuale d’uso
 {: id="reusephotoframe-manuale-duso"}
 
-- Si applica a: app 0.3.0 (in sviluppo)
+- Si applica a: app 0.3.1 (in sviluppo)
 - Last Update: 2026-12-10
-- Schermate: acquisite su un tablet Android 9 (una su un tablet Android 4.3), con la lingua del dispositivo impostata sull’italiano. Colori e forme variano leggermente a seconda della versione di Android e del modello. Le foto e le cartelle mostrate («Samples», «Mountains», «Sea», «Flowers», `nas/photos`, `frame`) sono inventate per questo manuale. Nelle righe con il nome della cartella vuoto, i nomi delle cartelle del proprietario del dispositivo sono stati cancellati
+- Schermate: acquisite su un tablet Android 9 (una su un tablet Android 4.3), con la lingua del dispositivo impostata sull’italiano. Il menu della presentazione è stato acquisito su uno smartphone Android 16 in orizzontale. Colori e forme variano leggermente a seconda della versione di Android e del modello. Le foto e le cartelle mostrate («Samples», «Mountains», «Sea», «Flowers», `nas/photos`, `frame`) sono inventate per questo manuale. Nelle righe con il nome della cartella vuoto, i nomi delle cartelle del proprietario del dispositivo sono stati cancellati
 - Questa è una traduzione del manuale giapponese. In caso di differenze, prevale la versione giapponese
 
 Come usare l’app che **riutilizza come cornice digitale un tablet Android che non usi più**.
@@ -55,20 +55,13 @@ Come usare l’app che **riutilizza come cornice digitale un tablet Android che 
 ## 2. Installare l’app
 {: id="2-installare-lapp"}
 
-L’app non è ancora sullo store. Copia sul dispositivo il file APK ricevuto dallo sviluppatore (`ReusePhotoFrame-<versione>.apk`) e aprilo per installarlo (copiandolo da un computer via USB, ricevendolo per e-mail, ecc.).
+Installa l’app dal Google Play Store.
 
-1. Nelle «Impostazioni» del dispositivo, consenti l’installazione di app esterne allo store
-   - Fino ad Android 7: «Impostazioni» → «Sicurezza» → attiva «Origini sconosciute»
-   - Da Android 8: per l’app che apre l’APK (ad esempio un gestore di file), attiva «Consenti da questa fonte»
-2. Apri il file APK e tocca «Installa»
+1. Sul dispositivo, apri la [pagina di ReusePhotoFrame su Google Play](https://play.google.com/store/apps/details?id=dev.suu400mh.photoframe)
+2. Tocca «Installa»
 3. «**ReusePhotoFrame**» compare nella schermata Home o nell’elenco delle app
 
-Dopo l’installazione puoi disattivare di nuovo l’impostazione del passo 1.
-
-**Quando esce una nuova versione**, apri il nuovo APK allo stesso modo e tocca «Installa». Viene installata sopra la versione precedente e le tue impostazioni (cartelle scelte, NAS, timer, ecc.) vengono conservate.
-
-- Se compare «App non installata» o un messaggio simile: è installata una versione di prova ricevuta dallo sviluppatore. Disinstalla prima l’app, poi installala (le impostazioni vanno perse; sceglile di nuovo)
-- **Un’app installata dal Google Play Store e una installata da un file APK non possono sostituirsi a vicenda** (sono firmate con chiavi diverse). Per passare alla versione dello store o tornare a quella APK, disinstalla prima l’app, poi installala (le impostazioni vanno perse; sceglile di nuovo)
+**Quando esce una nuova versione**, tocca «Aggiorna» nel Google Play Store (sui dispositivi con l’aggiornamento automatico delle app attivo, si aggiorna da sola). Le tue impostazioni (cartelle scelte, NAS, timer, ecc.) vengono conservate.
 
 ## 3. Aprire l’app e la schermata delle impostazioni
 {: id="3-aprire-lapp-e-la-schermata-delle-impostazioni"}
@@ -358,12 +351,13 @@ Il selettore dell’ora (Android 9. Su Android 4.3, i numeri si scorrono verso l
 
   | Pulsante | Cosa consente |
   |---|---|
-  | «Mostra sopra altre app» | Android 10 e successivi. Senza, la schermata non si apre all’ora di inizio (anche se l’app era rimasta aperta e lo schermo si era spento). Non si apre nemmeno all’accensione del dispositivo |
+  | «Mostra sopra altre app» | Android 10 e successivi. Senza, la schermata non si apre all’ora di inizio (anche se l’app era rimasta aperta e lo schermo si era spento). Non si apre nemmeno all’accensione del dispositivo. Su Android 11 e successivi il pulsante apre un elenco di app: cerca «ReusePhotoFrame», toccala e consentila |
   | «Sveglie e promemoria» | Android 12 e successivi. Senza, la presentazione parte comunque, ma può arrivare con qualche minuto di ritardo |
 
 - **Sui dispositivi HUAWEI, HONOR, Xiaomi, OPPO, realme, OnePlus e vivo, mentre il timer è in uso, la schermata del timer mostra «Su questo modello, le impostazioni di risparmio batteria possono impedire che la presentazione compaia dopo un riavvio e che lo schermo si accenda all’ora di inizio. Nella schermata che si apre, consenti l’avvio automatico di questa app (su HUAWEI, in «Avvio app», disattiva l’interruttore di questa app, lascia attivo «Avvio automatico» e tocca «OK»). Se l’hai già consentito, puoi lasciare così» con il pulsante «Apri impostazioni di avvio automatico»** (vedi «Avvio app» di HUAWEI sopra). Il pulsante apre la schermata delle impostazioni di avvio automatico del dispositivo («Avvio app» su HUAWEI). Consenti questa app e torna alla schermata del timer con «Indietro». Se sul tuo modello quella schermata non si può aprire, si apre invece la schermata «Informazioni app» di questa app; cerca lì una voce come «Batteria»
   - L’app non può sapere se l’hai consentito, quindi **il messaggio continua a comparire anche dopo averlo consentito**. Se l’hai consentito, puoi lasciare così
   - Su HUAWEI (Android 9), nell’elenco «Avvio app» che si apre, disattiva l’interruttore di «ReusePhotoFrame» (passa a «Gestisci manualmente»), lascia attivo «Avvio automatico» nella finestra che compare e tocca «OK»
+  - Su OPPO (Android 16) il pulsante apre la schermata «Informazioni app». Sull’unico dispositivo provato, con le due voci della tabella sopra consentite, lo schermo si è acceso all’ora di inizio e la presentazione è comparsa circa 2 minuti dopo l’accensione del dispositivo, senza bisogno di cambiare nulla qui
 
 - Su Android 5.0 e successivi, mentre il timer è in uso, nella barra di stato compare l’icona di una sveglia (la successiva ora di inizio)
 - Il timer funziona con l’orologio del dispositivo. Verifica che data, ora e fuso orario del dispositivo siano corretti
@@ -381,6 +375,7 @@ Il selettore dell’ora (Android 9. Su Android 4.3, i numeri si scorrono verso l
 
 - Se sul dispositivo non c’è alcun account Google, compare «Su questo dispositivo non c’è alcun account Google che sincronizza un calendario. Accedi con un account Google. Subito dopo l’accesso, attendi un po’ che il calendario si sincronizzi, poi scegli di nuovo». Tocca «Aggiungi un account Google (accedi)» e accedi
 - **Subito dopo l’accesso, possono servire alcuni minuti perché gli eventi arrivino sul dispositivo (sincronizzazione).** Se l’account non compare nell’elenco, attendi un po’, poi tocca «Eventi: Disattivati» e scegli di nuovo
+- **Sui dispositivi Android 4.3 potrebbe non essere possibile aggiungere un nuovo account Google** (sull’unico dispositivo provato, l’accesso non è riuscito nella schermata di accesso di Android; 2026-12-10). Si possono mostrare gli eventi di un account già presente sul dispositivo
 - Vengono letti gli eventi arrivati sul dispositivo tramite **la sincronizzazione dell’account Google del dispositivo**. Questa app non va a leggerli su Internet. In «Impostazioni» → «Account» del dispositivo, verifica che la sincronizzazione di «Calendario» sia attiva per quell’account
 - **Gli eventi aggiunti in Google Calendar potrebbero non arrivare da soli sul dispositivo.** Sui tablet meno recenti, la sincronizzazione automatica può essere disattivata o ferma da tempo (sui dispositivi Android 4.3 e 9 che abbiamo provato, gli eventi sono arrivati solo dopo una sincronizzazione manuale). Apri «Impostazioni» → «Account» → «Google» → quell’account e tocca «Sincronizza ora» per riceverli. Se collochi il dispositivo come cornice digitale, **attiva la sincronizzazione automatica** in «Impostazioni» → «Account»
 - Vengono mostrati solo i calendari dell’account scelto impostati per essere «mostrati» nell’app Google Calendar. Per nascondere un calendario, disattivane la visualizzazione nell’app del calendario
@@ -430,7 +425,7 @@ Il riquadro in alto a destra mostra elementi come questi.
 | La presentazione non compare la mattina (all’ora di inizio) | Su Android 10 e successivi, verifica se la schermata del timer mostra «Per accendere lo schermo all’ora di inizio…» e, in tal caso, tocca il pulsante per consentirlo. Verifica anche nella schermata del timer che «Usa il timer» e quel giorno siano selezionati e che l’ora del dispositivo sia corretta |
 | Dopo aver scelto «Mostra gli eventi di oggi», l’elenco degli account o gli eventi non compaiono | In «Impostazioni» → «Account» → «Google», verifica che la sincronizzazione di «Calendario» sia attiva per quell’account. Subito dopo l’accesso, attendi alcuni minuti e scegli di nuovo. Se gli eventi di oggi non compaiono nemmeno nell’app del calendario, la sincronizzazione del dispositivo è ferma; apri quell’account e tocca «Sincronizza ora» («Eventi di oggi» nel §5). Se gli eventi compaiono nell’app del calendario ma non qui, verifica che il calendario sia impostato per essere «mostrato» nell’app del calendario |
 | Compare «Impossibile mostrare gli eventi perché manca l’autorizzazione a leggere il calendario» (Android 6.0 e successivi) | Tocca di nuovo «Eventi: Disattivati», scegli «Mostra gli eventi di oggi» e tocca «Consenti». Se avevi scelto «Non chiedere più», consenti «Calendario» in «Impostazioni» → «App» → «ReusePhotoFrame» → «Autorizzazioni» |
-| Gli eventi non compaiono su un dispositivo meno recente (Android 4.x) | La sincronizzazione del calendario dell’account Google ha funzionato anche su un dispositivo Android 4.3 (2026-12-08). Ma se la sincronizzazione automatica è disattivata, gli eventi non arrivano. Attivala in «Impostazioni» → «Account», oppure tocca «Aggiorna» nel menu dell’app del calendario. Verifica che gli eventi di oggi si vedano nell’app del calendario |
+| Gli eventi non compaiono su un dispositivo meno recente (Android 4.x) | La sincronizzazione del calendario dell’account Google ha funzionato anche su un dispositivo Android 4.3 (2026-12-08). Ma se la sincronizzazione automatica è disattivata, gli eventi non arrivano. Attivala in «Impostazioni» → «Account», oppure tocca «Aggiorna» nel menu dell’app del calendario. Verifica che gli eventi di oggi si vedano nell’app del calendario. Se non riesci ad aggiungere un nuovo account, scegline uno già presente sul dispositivo («Eventi di oggi» nel §5) |
 | Il manuale d’uso o l’informativa sulla privacy di «Informazioni su questa app» non si apre e compare «La connessione non è privata» o simile (dispositivi precedenti ad Android 7.1) | I dispositivi meno recenti non possono verificare il certificato del sito che ospita le pagine (GitHub Pages) (verificato con Chrome su un dispositivo Android 4.3 il 2026-12-09. Non è un problema dell’app; vedi l’avviso mostrato prima dell’apertura). Apri le stesse pagine ([Manuale d’uso](https://publicappssuu.github.io/ReusePhotoFrame-Docs/it/manual/), [Informativa sulla privacy](https://publicappssuu.github.io/ReusePhotoFrame-Docs/it/privacy-policy/)) nel browser di uno smartphone o di un computer |
 | Alcuni video non vengono mostrati | I video che il dispositivo non può riprodurre vengono saltati (§1, §5). I dispositivi meno recenti potrebbero non riprodurre i video di smartphone recenti (H.265, ecc.). Convertili in mp4 H.264 su un computer, ad esempio |
 

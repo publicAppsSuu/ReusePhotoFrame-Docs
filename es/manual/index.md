@@ -8,9 +8,9 @@ lang: es
 # ReusePhotoFrame Manual de usuario
 {: id="reusephotoframe-manual-de-usuario"}
 
-- Se aplica a: aplicación 0.3.0 (en desarrollo)
+- Se aplica a: aplicación 0.3.1 (en desarrollo)
 - Last Update: 2026-12-10
-- Capturas de pantalla: tomadas en una tableta con Android 9 (una en una tableta con Android 4.3), con el idioma del dispositivo en español. Los colores y las formas varían un poco según la versión de Android y el modelo. Las fotos y carpetas que aparecen («Samples», «Mountains», «Sea», «Flowers», `nas/photos`, `frame`) son inventadas para este manual. En las filas con el nombre de carpeta en blanco se borraron los nombres de las carpetas del propietario del dispositivo
+- Capturas de pantalla: tomadas en una tableta con Android 9 (una en una tableta con Android 4.3), con el idioma del dispositivo en español. El menú de la presentación se tomó en un smartphone con Android 16 en horizontal. Los colores y las formas varían un poco según la versión de Android y el modelo. Las fotos y carpetas que aparecen («Samples», «Mountains», «Sea», «Flowers», `nas/photos`, `frame`) son inventadas para este manual. En las filas con el nombre de carpeta en blanco se borraron los nombres de las carpetas del propietario del dispositivo
 - Esta es una traducción del manual en japonés. Si hay diferencias, prevalece la versión japonesa
 
 Cómo usar la aplicación que **reutiliza como marco de fotos una tableta Android que ya no usa**.
@@ -55,20 +55,13 @@ Está escrito para el propietario del dispositivo (la persona que decide dónde 
 ## 2. Instalar la aplicación
 {: id="2-instalar-la-aplicación"}
 
-La aplicación aún no está en la tienda. Copie al dispositivo el archivo APK que recibió del desarrollador (`ReusePhotoFrame-<versión>.apk`) y ábralo para instalarlo (copiándolo desde un ordenador por USB, recibiéndolo por correo, etc.).
+Instale la aplicación desde Google Play Store.
 
-1. En los «Ajustes» del dispositivo, permita instalar aplicaciones de fuera de la tienda
-   - Hasta Android 7: «Ajustes» → «Seguridad» → active «Orígenes desconocidos»
-   - Desde Android 8: para la aplicación que abre el APK (como un gestor de archivos), active «Permitir desde esta fuente»
-2. Abra el archivo APK y toque «Instalar»
+1. En el dispositivo, abra la [página de ReusePhotoFrame en Google Play](https://play.google.com/store/apps/details?id=dev.suu400mh.photoframe)
+2. Toque «Instalar»
 3. «**ReusePhotoFrame**» aparece en la pantalla de inicio o en la lista de aplicaciones
 
-Después de instalarla, puede volver a desactivar el ajuste del paso 1.
-
-**Cuando salga una versión nueva**, abra el APK nuevo del mismo modo y toque «Instalar». Se instala sobre la versión anterior y sus ajustes (carpetas elegidas, NAS, temporizador, etc.) se conservan.
-
-- Si aparece «Aplicación no instalada» o algo parecido: hay instalada una versión de prueba recibida del desarrollador. Desinstale primero la aplicación y luego instálela (los ajustes se pierden; vuelva a elegirlos)
-- **Una aplicación instalada desde Google Play Store y otra instalada desde un archivo APK no pueden sustituirse entre sí** (están firmadas con claves distintas). Para pasar a la versión de la tienda o volver a la del APK, desinstale primero la aplicación y luego instálela (los ajustes se pierden; vuelva a elegirlos)
+**Cuando salga una versión nueva**, toque «Actualizar» en Google Play Store (en los dispositivos con la actualización automática de aplicaciones activada, se actualiza sola). Sus ajustes (carpetas elegidas, NAS, temporizador, etc.) se conservan.
 
 ## 3. Al abrir la aplicación y la pantalla de ajustes
 {: id="3-al-abrir-la-aplicación-y-la-pantalla-de-ajustes"}
@@ -358,12 +351,13 @@ El selector de hora (Android 9. En Android 4.3, los números se giran hacia arri
 
   | Botón | Qué permite |
   |---|---|
-  | «Mostrar sobre otras aplicaciones» | Android 10 y posteriores. Sin él, la pantalla no se abre a la hora de inicio (aunque la aplicación siguiera abierta y la pantalla se apagara). Tampoco se abre al encender el dispositivo |
+  | «Mostrar sobre otras aplicaciones» | Android 10 y posteriores. Sin él, la pantalla no se abre a la hora de inicio (aunque la aplicación siguiera abierta y la pantalla se apagara). Tampoco se abre al encender el dispositivo. En Android 11 y posteriores, el botón abre una lista de aplicaciones: busque «ReusePhotoFrame», tóquela y permítala |
   | «Alarmas y recordatorios» | Android 12 y posteriores. Sin él la presentación empieza igualmente, pero puede llegar con unos minutos de retraso |
 
 - **En dispositivos HUAWEI, HONOR, Xiaomi, OPPO, realme, OnePlus y vivo, mientras se usa el temporizador, la pantalla del temporizador muestra «En este modelo, los ajustes de ahorro de batería pueden impedir que la presentación aparezca tras reiniciar y que la pantalla se encienda a la hora de inicio. En la pantalla que se abre, permita el inicio automático de esta aplicación (en HUAWEI, en «Inicio de aplicaciones», desactive el interruptor de esta aplicación, deje activado «Inicio automático» y toque «Aceptar»). Si ya lo permitió, puede dejarlo así» con el botón «Abrir ajustes de inicio automático»** (vea «Inicio de aplicaciones» de HUAWEI más arriba). El botón abre la pantalla de ajustes de inicio automático del dispositivo («Inicio de aplicaciones» en HUAWEI). Permita esta aplicación y vuelva a la pantalla del temporizador con «Atrás». Si en su modelo no se puede abrir esa pantalla, se abre en su lugar la pantalla «Información de la aplicación» de esta aplicación; busque ahí un elemento como «Batería»
   - La aplicación no puede saber si lo permitió, así que **el mensaje sigue apareciendo aunque lo haya permitido**. Si lo permitió, puede dejarlo así
   - En HUAWEI (Android 9), en la lista «Inicio de aplicaciones» que se abre, desactive el interruptor de «ReusePhotoFrame» (pasa a «Administrar manualmente»), deje activado «Inicio automático» en el cuadro que aparece y toque «Aceptar»
+  - En OPPO (Android 16), el botón abre la pantalla «Información de la aplicación». En el único dispositivo probado, con los dos elementos de la tabla anterior permitidos, la pantalla se encendió a la hora de inicio y la presentación apareció unos 2 minutos después de encender el dispositivo, sin necesidad de cambiar nada aquí
 
 - En Android 5.0 y posteriores, mientras se usa el temporizador, aparece un icono de despertador en la barra de estado (la siguiente hora de inicio)
 - El temporizador funciona con el reloj del dispositivo. Compruebe que la fecha, la hora y la zona horaria del dispositivo son correctas
@@ -381,6 +375,7 @@ El selector de hora (Android 9. En Android 4.3, los números se giran hacia arri
 
 - Si no hay ninguna cuenta de Google en el dispositivo, aparece «No hay ninguna cuenta de Google que sincronice un calendario en este dispositivo. Inicie sesión con una cuenta de Google. Justo después de iniciar sesión, espere un poco a que se sincronice el calendario y vuelva a elegir». Toque «Añadir una cuenta de Google (iniciar sesión)» e inicie sesión
 - **Justo después de iniciar sesión, los eventos pueden tardar unos minutos en llegar al dispositivo (sincronizarse).** Si la cuenta no aparece en la lista, espere un poco y luego toque «Eventos: Desactivado» y vuelva a elegir
+- **En dispositivos con Android 4.3, es posible que no se pueda añadir una cuenta de Google nueva** (en el único dispositivo que probamos, no se pudo iniciar sesión en la pantalla de inicio de sesión de Android; 2026-12-10). Se pueden mostrar los eventos de una cuenta que ya esté en el dispositivo
 - Se leen los eventos que llegaron al dispositivo mediante **la sincronización de la cuenta de Google del dispositivo**. Esta aplicación no va a Internet a leerlos. En «Ajustes» → «Cuentas» del dispositivo, compruebe que la sincronización de «Calendario» está activada para esa cuenta
 - **Los eventos añadidos en Google Calendar pueden no llegar solos al dispositivo.** En tabletas antiguas, la sincronización automática puede estar desactivada o parada desde hace tiempo (en los dispositivos con Android 4.3 y 9 que probamos, los eventos no llegaron hasta sincronizar a mano). Abra «Ajustes» → «Cuentas» → «Google» → esa cuenta y toque «Sincronizar ahora» para recibirlos. Si coloca el dispositivo como marco de fotos, **active la sincronización automática** en «Ajustes» → «Cuentas»
 - Solo se muestran los calendarios de la cuenta elegida que están configurados para «mostrarse» en la aplicación Google Calendar. Para ocultar un calendario, desactive su visualización en la aplicación de calendario
@@ -430,7 +425,7 @@ El recuadro de la parte superior derecha muestra elementos como estos.
 | La presentación no aparece por la mañana (a la hora de inicio) | En Android 10 y posteriores, compruebe si la pantalla del temporizador muestra «Para encender la pantalla a la hora de inicio…» y, si es así, toque el botón para permitirlo. Compruebe también en la pantalla del temporizador que «Usar el temporizador» y ese día están marcados, y que la hora del dispositivo es correcta |
 | Tras elegir «Mostrar los eventos de hoy», no aparece la lista de cuentas o los eventos | En «Ajustes» → «Cuentas» → «Google», compruebe que la sincronización de «Calendario» está activada para esa cuenta. Justo después de iniciar sesión, espere unos minutos y vuelva a elegir. Si los eventos de hoy tampoco aparecen en la aplicación de calendario, la sincronización del dispositivo está parada; abra esa cuenta y toque «Sincronizar ahora» («Eventos de hoy» en el §5). Si los eventos aparecen en la aplicación de calendario pero no aquí, compruebe que el calendario está configurado para «mostrarse» en la aplicación de calendario |
 | Aparece «No se pueden mostrar los eventos porque falta el permiso para leer el calendario» (Android 6.0 y posteriores) | Toque de nuevo «Eventos: Desactivado», elija «Mostrar los eventos de hoy» y toque «Permitir». Si había elegido «No volver a preguntar», permita «Calendario» en «Ajustes» → «Aplicaciones» → «ReusePhotoFrame» → «Permisos» |
-| Los eventos no aparecen en un dispositivo antiguo (Android 4.x) | La sincronización del calendario de la cuenta de Google funcionó incluso en un dispositivo con Android 4.3 (2026-12-08). Pero si la sincronización automática está desactivada, los eventos no llegan. Actívela en «Ajustes» → «Cuentas», o toque «Actualizar» en el menú de la aplicación de calendario. Compruebe que los eventos de hoy se ven en la aplicación de calendario |
+| Los eventos no aparecen en un dispositivo antiguo (Android 4.x) | La sincronización del calendario de la cuenta de Google funcionó incluso en un dispositivo con Android 4.3 (2026-12-08). Pero si la sincronización automática está desactivada, los eventos no llegan. Actívela en «Ajustes» → «Cuentas», o toque «Actualizar» en el menú de la aplicación de calendario. Compruebe que los eventos de hoy se ven en la aplicación de calendario. Si no puede añadir una cuenta nueva, elija una que ya esté en el dispositivo («Eventos de hoy» en el §5) |
 | El manual de usuario o la política de privacidad de «Acerca de esta aplicación» no se abre y aparece «La conexión no es privada» o similar (dispositivos anteriores a Android 7.1) | Los dispositivos antiguos no pueden verificar el certificado del sitio que aloja las páginas (GitHub Pages) (comprobado con Chrome en un dispositivo con Android 4.3 el 2026-12-09. No es un fallo de la aplicación; vea el aviso que aparece antes de abrirla). Abra las mismas páginas ([Manual de usuario](https://publicappssuu.github.io/ReusePhotoFrame-Docs/es/manual/), [Política de privacidad](https://publicappssuu.github.io/ReusePhotoFrame-Docs/es/privacy-policy/)) en el navegador de un smartphone o un ordenador |
 | Algunos vídeos no se muestran | Los vídeos que el dispositivo no puede reproducir se omiten (§1, §5). Los dispositivos antiguos pueden no reproducir vídeos de smartphones recientes (H.265, etc.). Conviértalos a mp4 H.264 en un ordenador, por ejemplo |
 

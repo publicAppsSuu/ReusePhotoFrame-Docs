@@ -8,9 +8,9 @@ lang: de
 # ReusePhotoFrame Bedienungsanleitung
 {: id="reusephotoframe-bedienungsanleitung"}
 
-- Gilt für: App 0.3.0 (in Entwicklung)
+- Gilt für: App 0.3.1 (in Entwicklung)
 - Last Update: 2026-12-10
-- Bildschirmfotos: auf einem Tablet mit Android 9 aufgenommen (eines auf einem Tablet mit Android 4.3), Gerätesprache Deutsch. Farben und Formen unterscheiden sich je nach Android-Version und Modell leicht. Die gezeigten Fotos und Ordner („Samples“, „Mountains“, „Sea“, „Flowers“, `nas/photos`, `frame`) wurden für diese Anleitung erfunden. Bei Zeilen mit leerem Ordnernamen wurden die Ordnernamen des Gerätebesitzers entfernt
+- Bildschirmfotos: auf einem Tablet mit Android 9 aufgenommen (eines auf einem Tablet mit Android 4.3), Gerätesprache Deutsch. Das Menü der Diashow wurde auf einem quer gehaltenen Smartphone mit Android 16 aufgenommen. Farben und Formen unterscheiden sich je nach Android-Version und Modell leicht. Die gezeigten Fotos und Ordner („Samples“, „Mountains“, „Sea“, „Flowers“, `nas/photos`, `frame`) wurden für diese Anleitung erfunden. Bei Zeilen mit leerem Ordnernamen wurden die Ordnernamen des Gerätebesitzers entfernt
 - Dies ist eine Übersetzung der japanischen Anleitung. Bei Abweichungen gilt die japanische Fassung
 
 So verwenden Sie die App, die **ein nicht mehr genutztes Android-Tablet als digitalen Bilderrahmen weiterverwendet**.
@@ -55,20 +55,13 @@ Sie richtet sich an den Besitzer des Geräts (die Person, die festlegt, wo die F
 ## 2. Die App installieren
 {: id="2-die-app-installieren"}
 
-Die App ist noch nicht im Store. Kopieren Sie die APK-Datei, die Sie vom Entwickler erhalten haben (`ReusePhotoFrame-<Version>.apk`), auf das Gerät und öffnen Sie sie zum Installieren (per USB vom Computer kopieren, per E-Mail erhalten usw.).
+Installieren Sie die App aus dem Google Play Store.
 
-1. Erlauben Sie in den „Einstellungen“ des Geräts das Installieren von Apps außerhalb des Stores
-   - Bis Android 7: „Einstellungen“ → „Sicherheit“ → „Unbekannte Herkunft“ einschalten
-   - Ab Android 8: für die App, die die APK öffnet (z. B. eine Dateiverwaltung), „Dieser Quelle vertrauen“ einschalten
-2. Öffnen Sie die APK-Datei und tippen Sie auf „Installieren“
+1. Öffnen Sie auf dem Gerät die [Seite von ReusePhotoFrame bei Google Play](https://play.google.com/store/apps/details?id=dev.suu400mh.photoframe)
+2. Tippen Sie auf „Installieren“
 3. „**ReusePhotoFrame**“ erscheint auf dem Startbildschirm oder in der App-Liste
 
-Nach der Installation können Sie die Einstellung aus Schritt 1 wieder ausschalten.
-
-**Wenn eine neue Version erscheint**, öffnen Sie die neue APK auf dieselbe Weise und tippen Sie auf „Installieren“. Sie wird über die vorherige Version installiert, und Ihre Einstellungen (gewählte Ordner, NAS, Timer usw.) bleiben erhalten.
-
-- Wenn „App nicht installiert“ o. Ä. erscheint: Es ist eine Testversion vom Entwickler installiert. Deinstallieren Sie die App zuerst und installieren Sie dann (die Einstellungen gehen verloren; wählen Sie sie neu)
-- **Eine aus dem Google Play Store installierte App und eine aus einer APK-Datei installierte App können einander nicht ersetzen** (sie sind mit unterschiedlichen Schlüsseln signiert). Um zur Store-Version oder zurück zur APK-Version zu wechseln, deinstallieren Sie die App zuerst und installieren Sie dann (die Einstellungen gehen verloren; wählen Sie sie neu)
+**Wenn eine neue Version erscheint**, tippen Sie im Google Play Store auf „Aktualisieren“ (auf Geräten mit eingeschalteten automatischen App-Updates wird die App von selbst aktualisiert). Ihre Einstellungen (gewählte Ordner, NAS, Timer usw.) bleiben erhalten.
 
 ## 3. Die App öffnen und der Einstellungsbildschirm
 {: id="3-die-app-öffnen-und-der-einstellungsbildschirm"}
@@ -358,12 +351,13 @@ Die Zeitauswahl (Android 9. Unter Android 4.3 werden die Zahlen nach oben und un
 
   | Schaltfläche | Was erlaubt wird |
   |---|---|
-  | „Über anderen Apps einblenden“ | Ab Android 10. Ohne dies öffnet sich der Bildschirm zur Startzeit nicht (auch wenn die App offen blieb und der Bildschirm ausging). Auch beim Einschalten des Geräts öffnet er sich nicht |
+  | „Über anderen Apps einblenden“ | Ab Android 10. Ohne dies öffnet sich der Bildschirm zur Startzeit nicht (auch wenn die App offen blieb und der Bildschirm ausging). Auch beim Einschalten des Geräts öffnet er sich nicht. Ab Android 11 öffnet die Schaltfläche eine Liste der Apps: dort „ReusePhotoFrame“ suchen, antippen und erlauben |
   | „Wecker und Erinnerungen“ | Ab Android 12. Die Diashow startet auch ohne, kann aber einige Minuten zu spät kommen |
 
 - **Auf Geräten von HUAWEI, HONOR, Xiaomi, OPPO, realme, OnePlus und vivo zeigt der Timer-Bildschirm bei Gebrauch des Timers „Auf diesem Modell können Energiespareinstellungen verhindern, dass die Diashow nach einem Neustart erscheint und sich der Bildschirm zur Startzeit einschaltet. Erlauben Sie dieser App auf dem sich öffnenden Bildschirm den automatischen Start (bei HUAWEI unter „App-Start“ den Schalter dieser App ausschalten, „Automatischer Start“ eingeschaltet lassen und „OK“ tippen). Wenn Sie es bereits erlaubt haben, können Sie es so lassen“ mit der Schaltfläche „Autostart-Einstellungen öffnen“** (siehe „App-Start“ bei HUAWEI oben). Die Schaltfläche öffnet den Autostart-Bildschirm des Geräts (bei HUAWEI „App-Start“). Erlauben Sie diese App und kehren Sie mit „Zurück“ zum Timer-Bildschirm zurück. Lässt sich der Bildschirm auf Ihrem Modell nicht öffnen, öffnet sich stattdessen der Bildschirm „App-Info“ dieser App; suchen Sie dort einen Eintrag wie „Akku“
   - Die App kann nicht erkennen, ob Sie es erlaubt haben, daher **bleibt die Meldung auch nach dem Erlauben stehen**. Wenn Sie es erlaubt haben, können Sie es so lassen
   - Bei HUAWEI (Android 9) in der sich öffnenden Liste „App-Start“ den Schalter für „ReusePhotoFrame“ ausschalten (es wird „Manuell verwalten“), im erscheinenden Dialog „Automatischer Start“ eingeschaltet lassen und „OK“ tippen
+  - Bei OPPO (Android 16) öffnet die Schaltfläche den Bildschirm „App-Info“. Auf dem einen Gerät, das wir ausprobiert haben, schaltete sich der Bildschirm zur Startzeit ein und die Diashow erschien etwa 2 Minuten nach dem Einschalten des Geräts, ohne dass hier etwas geändert wurde – sofern die beiden Punkte der Tabelle oben erlaubt waren
 
 - Ab Android 5.0 wird bei Gebrauch des Timers in der Statusleiste ein Weckersymbol angezeigt (die nächste Startzeit)
 - Der Timer richtet sich nach der Uhr des Geräts. Prüfen Sie, ob Datum, Uhrzeit und Zeitzone des Geräts stimmen
@@ -381,6 +375,7 @@ Die Zeitauswahl (Android 9. Unter Android 4.3 werden die Zahlen nach oben und un
 
 - Gibt es auf dem Gerät kein Google-Konto, erscheint „Auf diesem Gerät gibt es kein Google-Konto, das einen Kalender synchronisiert. Bitte melden Sie sich mit einem Google-Konto an. Warten Sie direkt nach der Anmeldung kurz, bis der Kalender synchronisiert ist, und wählen Sie dann erneut“. Tippen Sie auf „Google-Konto hinzufügen (anmelden)“ und melden Sie sich an
 - **Direkt nach der Anmeldung kann es einige Minuten dauern, bis die Termine auf dem Gerät ankommen (synchronisiert sind).** Erscheint das Konto nicht in der Liste, warten Sie kurz, tippen Sie dann auf „Termine: Aus“ und wählen Sie erneut
+- **Auf Geräten mit Android 4.3 lässt sich unter Umständen kein neues Google-Konto hinzufügen** (auf dem einen Gerät, das wir ausprobiert haben, schlug die Anmeldung im Anmeldebildschirm von Android fehl; 2026-12-10). Termine eines Kontos, das bereits auf dem Gerät ist, können angezeigt werden
 - Gelesen werden die Termine, die über **die Synchronisierung des Google-Kontos auf dem Gerät** angekommen sind. Diese App liest sie nicht selbst aus dem Internet. Prüfen Sie unter „Einstellungen“ → „Konten“ des Geräts, ob die Synchronisierung von „Kalender“ für dieses Konto eingeschaltet ist
 - **In Google Kalender hinzugefügte Termine kommen eventuell nicht von selbst auf dem Gerät an.** Bei älteren Tablets kann die automatische Synchronisierung aus sein oder lange stillstehen (auf den getesteten Geräten mit Android 4.3 und 9 kamen Termine erst nach manueller Synchronisierung an). Öffnen Sie „Einstellungen“ → „Konten“ → „Google“ → das Konto und tippen Sie auf „Jetzt synchronisieren“. Wenn Sie das Gerät als Bilderrahmen aufstellen, **schalten Sie die automatische Synchronisierung** unter „Einstellungen“ → „Konten“ **ein**
 - Gezeigt werden nur die Kalender des gewählten Kontos, die in der App Google Kalender auf „anzeigen“ stehen. Um einen Kalender auszublenden, schalten Sie seine Anzeige in der Kalender-App aus
@@ -430,7 +425,7 @@ Das Feld oben rechts zeigt Einträge wie diese.
 | Morgens (zur Startzeit) erscheint die Diashow nicht | Ab Android 10 prüfen Sie, ob der Timer-Bildschirm „Damit sich der Bildschirm zur Startzeit einschaltet…“ zeigt, und tippen Sie gegebenenfalls auf die Schaltfläche, um es zu erlauben. Prüfen Sie im Timer-Bildschirm auch, ob „Timer verwenden“ und der Tag markiert sind und die Uhrzeit des Geräts stimmt |
 | Nach der Wahl von „Heutige Termine anzeigen“ erscheinen die Kontoliste oder die Termine nicht | Prüfen Sie unter „Einstellungen“ → „Konten“ → „Google“, ob die Synchronisierung von „Kalender“ für dieses Konto eingeschaltet ist. Direkt nach der Anmeldung warten Sie einige Minuten und wählen erneut. Zeigt auch die Kalender-App die heutigen Termine nicht, steht die Synchronisierung des Geräts; öffnen Sie das Konto und tippen Sie auf „Jetzt synchronisieren“ („Heutige Termine“ in §5). Erscheinen die Termine in der Kalender-App, aber nicht hier, prüfen Sie, ob der Kalender in der Kalender-App auf „anzeigen“ steht |
 | „Termine können nicht angezeigt werden, da die Berechtigung zum Lesen des Kalenders fehlt“ erscheint (ab Android 6.0) | Tippen Sie erneut auf „Termine: Aus“, wählen Sie „Heutige Termine anzeigen“ und tippen Sie auf „Zulassen“. Hatten Sie „Nicht mehr fragen“ gewählt, erlauben Sie „Kalender“ unter „Einstellungen“ → „Apps“ → „ReusePhotoFrame“ → „Berechtigungen“ |
-| Auf einem älteren Gerät (Android 4.x) erscheinen keine Termine | Die Kalendersynchronisierung des Google-Kontos funktionierte auch auf einem Gerät mit Android 4.3 (2026-12-08). Ist die automatische Synchronisierung aber aus, kommen keine Termine an. Schalten Sie sie unter „Einstellungen“ → „Konten“ ein oder tippen Sie im Menü der Kalender-App auf „Aktualisieren“. Prüfen Sie, ob die heutigen Termine in der Kalender-App zu sehen sind |
+| Auf einem älteren Gerät (Android 4.x) erscheinen keine Termine | Die Kalendersynchronisierung des Google-Kontos funktionierte auch auf einem Gerät mit Android 4.3 (2026-12-08). Ist die automatische Synchronisierung aber aus, kommen keine Termine an. Schalten Sie sie unter „Einstellungen“ → „Konten“ ein oder tippen Sie im Menü der Kalender-App auf „Aktualisieren“. Prüfen Sie, ob die heutigen Termine in der Kalender-App zu sehen sind. Lässt sich kein neues Konto hinzufügen, wählen Sie eines, das bereits auf dem Gerät ist („Heutige Termine“ in §5) |
 | Bedienungsanleitung oder Datenschutzerklärung unter „Über diese App“ öffnen sich nicht und es erscheint z. B. „Dies ist keine sichere Verbindung“ (Geräte älter als Android 7.1) | Ältere Geräte können das Zertifikat der Website mit den Seiten (GitHub Pages) nicht prüfen (bestätigt mit Chrome auf einem Gerät mit Android 4.3 am 2026-12-09. Kein Fehler der App; siehe den Hinweis vor dem Öffnen). Öffnen Sie dieselben Seiten ([Bedienungsanleitung](https://publicappssuu.github.io/ReusePhotoFrame-Docs/de/manual/), [Datenschutzerklärung](https://publicappssuu.github.io/ReusePhotoFrame-Docs/de/privacy-policy/)) im Browser eines Smartphones oder Computers |
 | Manche Videos werden nicht gezeigt | Videos, die das Gerät nicht abspielen kann, werden übersprungen (§1, §5). Ältere Geräte können Videos neuerer Smartphones (H.265 usw.) eventuell nicht abspielen. Wandeln Sie sie z. B. am Computer in H.264-mp4 um |
 
