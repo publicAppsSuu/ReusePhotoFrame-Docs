@@ -8,9 +8,9 @@ lang: en
 # ReusePhotoFrame User manual
 {: id="reusephotoframe-user-manual"}
 
-- Applies to: app 0.3.0 (in development)
+- Applies to: app 0.3.1 (in development)
 - Last Update: 2026-12-10
-- Screenshots: taken on an Android 9 tablet (one on an Android 4.3 tablet) with the device language set to English. Colors and shapes differ slightly by Android version and model. The photos and folders shown ("Samples", "Mountains", "Sea", "Flowers", `nas/photos`, `frame`) are made up for this manual. Rows whose folder name is blank had the device owner's folder names removed
+- Screenshots: taken on an Android 9 tablet (one on an Android 4.3 tablet) with the device language set to English. The slideshow menu was taken on an Android 16 smartphone held sideways. Colors and shapes differ slightly by Android version and model. The photos and folders shown ("Samples", "Mountains", "Sea", "Flowers", `nas/photos`, `frame`) are made up for this manual. Rows whose folder name is blank had the device owner's folder names removed
 - This is a translation of the Japanese manual. If the two differ, the Japanese version prevails
 
 How to use the app that **turns an Android tablet you no longer use into a photo frame**.
@@ -55,20 +55,13 @@ It is written for the owner of the device (the person who decides where the phot
 ## 2. Installing the app
 {: id="2-installing-the-app"}
 
-The app is not in the store yet. Copy the APK file you received from the developer (`ReusePhotoFrame-<version>.apk`) to the device and open it to install (copy it from a computer over USB, receive it by email, etc.).
+Install the app from the Google Play Store.
 
-1. In the device's "Settings", allow installing apps from outside the store
-   - Up to Android 7: "Settings" → "Security" → turn on "Unknown sources"
-   - From Android 8: for the app that opens the APK (such as a file manager), turn on "Allow from this source"
-2. Open the APK file and tap "Install"
+1. On the device, open the [ReusePhotoFrame page on Google Play](https://play.google.com/store/apps/details?id=dev.suu400mh.photoframe)
+2. Tap "Install"
 3. "**ReusePhotoFrame**" appears on the home screen or in the app list
 
-After installing, you may turn the setting in step 1 back off.
-
-**When a new version comes out**, open the new APK the same way and tap "Install". It installs over the previous version, and your settings (chosen folders, NAS, timer, etc.) are kept.
-
-- If it says "App not installed" or similar: a test version received from the developer is installed. Uninstall the app first, then install (the settings are lost, so choose them again)
-- **An app installed from the Google Play Store and an app installed from an APK file cannot replace each other** (they are signed with different keys). To move to the store version or back to the APK version, uninstall the app first, then install (the settings are lost, so choose them again)
+**When a new version comes out**, tap "Update" in the Google Play Store (on devices with automatic app updates turned on, it updates by itself). Your settings (chosen folders, NAS, timer, etc.) are kept.
 
 ## 3. Opening the app and the settings screen
 {: id="3-opening-the-app-and-the-settings-screen"}
@@ -358,12 +351,13 @@ The time picker (Android 9. On Android 4.3, the numbers are turned up and down).
 
   | Button | What it allows |
   |---|---|
-  | "Display over other apps" | Android 10 and later. Without it, the screen does not open at the start time (even if the app was left open and the screen turned off). It does not open when the device is turned on either |
+  | "Display over other apps" | Android 10 and later. Without it, the screen does not open at the start time (even if the app was left open and the screen turned off). It does not open when the device is turned on either. On Android 11 and later, the button opens a list of apps: find "ReusePhotoFrame", tap it, and allow it |
   | "Alarms & reminders" | Android 12 and later. The slideshow starts without it, but may be a few minutes late |
 
 - **On HUAWEI, HONOR, Xiaomi, OPPO, realme, OnePlus and vivo devices, while the timer is in use, the timer screen shows "On this model, battery-saving settings may stop the slideshow from appearing after a restart and the screen from turning on at the start time. On the screen that opens, please allow this app to auto-launch (on HUAWEI, in "App launch", turn off the switch for this app, keep "Auto-launch" on, and tap "OK"). If you have already allowed it, you can leave it as it is" with the "Open auto-launch settings" button** (see HUAWEI's "App launch" above). Tapping the button opens the device's auto-launch settings screen ("App launch" on HUAWEI). Allow this app and go back to the timer screen with "Back". If the screen cannot be opened on your model, this app's "App info" screen opens instead; look for an item such as "Battery" there
   - The app cannot tell whether you allowed it, so **the message stays even after you allow it**. If you have allowed it, you can leave it as it is
   - On HUAWEI (Android 9), in the "App launch" list that opens, turn off the switch for "ReusePhotoFrame" (it becomes "Manage manually"), keep "Auto-launch" on in the dialog that appears, and tap "OK"
+  - On OPPO (Android 16), the button opens the "App info" screen. On the one device we tried, once the two items in the table above were allowed, nothing had to be changed here: the screen turned on at the start time, and the slideshow appeared about 2 minutes after turning the device on
 
 - On Android 5.0 and later, while the timer is in use, an alarm clock icon is shown in the status bar (the next start time)
 - The timer runs on the device's clock. Check that the device's date, time and time zone are correct
@@ -381,6 +375,7 @@ The time picker (Android 9. On Android 4.3, the numbers are turned up and down).
 
 - If there is no Google account on the device, it shows "There is no Google account syncing a calendar on this device. Please sign in with a Google account. Right after signing in, wait a little for the calendar to sync, then choose again". Tap "Add a Google account (sign in)" and sign in
 - **Right after signing in, it can take a few minutes for the events to reach the device (sync).** If the account does not appear in the list, wait a little, then tap "Events: Off" and choose again
+- **On Android 4.3 devices, you may not be able to add a new Google account** (on the one device we tried, signing in failed on Android's sign-in screen; 2026-12-10). Events of an account that is already on the device can be shown
 - The events read are those that reached the device through **the device's Google account sync**. This app does not go to the internet to read them. In the device's "Settings" → "Accounts", check that "Calendar" sync is on for that account
 - **Events added in Google Calendar may not reach the device by themselves.** On older tablets, the device's auto-sync may be off, or sync may have stopped for a long time (on the Android 4.3 and 9 devices we tested, events did not arrive until synced by hand). Open the device's "Settings" → "Accounts" → "Google" → that account, and tap "Sync now" to get them. If you place the device as a photo frame, **turn on auto-sync** in the device's "Settings" → "Accounts"
 - Only the calendars of the chosen account that are set to "show" in the Google Calendar app are shown. To hide a calendar, turn off its display in the calendar app
@@ -430,7 +425,7 @@ The box at the top right shows items like these.
 | The slideshow does not appear in the morning (at the start time) | On Android 10 and later, check whether the timer screen shows "To turn the screen on at the start time…", and if it does, tap the button to allow it. Also check on the timer screen that "Use the timer" and that day are checked, and that the device's time is correct |
 | After choosing "Show today's events", the account list or the events do not appear | In the device's "Settings" → "Accounts" → "Google", check that "Calendar" sync is on for that account. Right after signing in, wait a few minutes and choose again. If today's events do not appear in the calendar app either, the device's sync has stopped; open that account and tap "Sync now" ("Today's events" in §5). If the events appear in the calendar app but not here, check that the calendar is set to "show" in the calendar app |
 | "Events cannot be shown because there is no permission to read the calendar" is shown (Android 6.0 and later) | Tap "Events: Off" again, choose "Show today's events", and tap "Allow". If you had chosen "Don't ask again", allow "Calendar" in the device's "Settings" → "Apps" → "ReusePhotoFrame" → "Permissions" |
-| Events do not appear on an older device (Android 4.x) | Google account calendar sync worked even on an Android 4.3 device (2026-12-08). But if auto-sync is off, events do not arrive. Turn on auto-sync in the device's "Settings" → "Accounts", or tap "Refresh" in the calendar app's menu. Check that today's events can be seen in the calendar app |
+| Events do not appear on an older device (Android 4.x) | Google account calendar sync worked even on an Android 4.3 device (2026-12-08). But if auto-sync is off, events do not arrive. Turn on auto-sync in the device's "Settings" → "Accounts", or tap "Refresh" in the calendar app's menu. Check that today's events can be seen in the calendar app. If you cannot add a new account, choose one that is already on the device ("Today's events" in §5) |
 | The user manual or privacy policy in "About this app" does not open, showing "Your connection is not private" or similar (devices older than Android 7.1) | Older devices cannot verify the certificate of the site hosting the pages (GitHub Pages) (confirmed with Chrome on an Android 4.3 device on 2026-12-09. It is not a problem with the app; see the notice shown before opening). Open the same pages ([User manual](https://publicappssuu.github.io/ReusePhotoFrame-Docs/en/manual/), [Privacy policy](https://publicappssuu.github.io/ReusePhotoFrame-Docs/en/privacy-policy/)) in the browser of a smartphone or computer |
 | Some videos are not shown | Videos the device cannot play are skipped (§1, §5). Older devices may not play videos from newer smartphones (H.265, etc.). Convert them to H.264 mp4 on a computer or similar |
 

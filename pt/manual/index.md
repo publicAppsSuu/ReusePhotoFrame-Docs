@@ -8,9 +8,9 @@ lang: pt
 # ReusePhotoFrame Manual do usuário
 {: id="reusephotoframe-manual-do-usuário"}
 
-- Aplica-se a: app 0.3.0 (em desenvolvimento)
+- Aplica-se a: app 0.3.1 (em desenvolvimento)
 - Last Update: 2026-12-10
-- Capturas de tela: feitas num tablet com Android 9 (uma num tablet com Android 4.3), com o idioma do dispositivo em português. As cores e as formas variam um pouco conforme a versão do Android e o modelo. As fotos e pastas mostradas (“Samples”, “Mountains”, “Sea”, “Flowers”, `nas/photos`, `frame`) foram inventadas para este manual. Nas linhas com o nome da pasta em branco, os nomes das pastas do proprietário do dispositivo foram apagados
+- Capturas de tela: feitas num tablet com Android 9 (uma num tablet com Android 4.3), com o idioma do dispositivo em português. O menu da apresentação foi capturado num smartphone com Android 16 na horizontal. As cores e as formas variam um pouco conforme a versão do Android e o modelo. As fotos e pastas mostradas (“Samples”, “Mountains”, “Sea”, “Flowers”, `nas/photos`, `frame`) foram inventadas para este manual. Nas linhas com o nome da pasta em branco, os nomes das pastas do proprietário do dispositivo foram apagados
 - Esta é uma tradução do manual em japonês. Em caso de diferença, prevalece a versão em japonês
 
 Como usar o app que **reaproveita como porta-retratos digital um tablet Android que você não usa mais**.
@@ -55,20 +55,13 @@ Como usar o app que **reaproveita como porta-retratos digital um tablet Android 
 ## 2. Instalar o app
 {: id="2-instalar-o-app"}
 
-O app ainda não está na loja. Copie para o dispositivo o arquivo APK recebido do desenvolvedor (`ReusePhotoFrame-<versão>.apk`) e abra-o para instalar (copiando de um computador por USB, recebendo por e-mail, etc.).
+Instale o app pela Google Play Store.
 
-1. Nas “Configurações” do dispositivo, permita instalar apps de fora da loja
-   - Até o Android 7: “Configurações” → “Segurança” → ative “Fontes desconhecidas”
-   - A partir do Android 8: para o app que abre o APK (como um gerenciador de arquivos), ative “Permitir desta fonte”
-2. Abra o arquivo APK e toque em “Instalar”
+1. No dispositivo, abra a [página do ReusePhotoFrame no Google Play](https://play.google.com/store/apps/details?id=dev.suu400mh.photoframe)
+2. Toque em “Instalar”
 3. “**ReusePhotoFrame**” aparece na tela inicial ou na lista de apps
 
-Depois de instalar, você pode desativar novamente a configuração do passo 1.
-
-**Quando sair uma versão nova**, abra o novo APK da mesma forma e toque em “Instalar”. Ela é instalada por cima da versão anterior e suas configurações (pastas escolhidas, NAS, temporizador, etc.) são mantidas.
-
-- Se aparecer “App não instalado” ou algo parecido: está instalada uma versão de teste recebida do desenvolvedor. Desinstale primeiro o app e depois instale (as configurações são perdidas; escolha-as novamente)
-- **Um app instalado pela Google Play Store e outro instalado a partir de um arquivo APK não podem substituir um ao outro** (são assinados com chaves diferentes). Para mudar para a versão da loja ou voltar para a versão APK, desinstale primeiro o app e depois instale (as configurações são perdidas; escolha-as novamente)
+**Quando sair uma versão nova**, toque em “Atualizar” na Google Play Store (em dispositivos com a atualização automática de apps ativada, o app se atualiza sozinho). Suas configurações (pastas escolhidas, NAS, temporizador, etc.) são mantidas.
 
 ## 3. Ao abrir o app e a tela de configurações
 {: id="3-ao-abrir-o-app-e-a-tela-de-configurações"}
@@ -358,12 +351,13 @@ O seletor de hora (Android 9. No Android 4.3, os números são rolados para cima
 
   | Botão | O que permite |
   |---|---|
-  | “Sobrepor a outros apps” | Android 10 e posteriores. Sem isso, a tela não abre na hora de início (mesmo que o app tenha ficado aberto e a tela tenha desligado). Também não abre ao ligar o dispositivo |
+  | “Sobrepor a outros apps” | Android 10 e posteriores. Sem isso, a tela não abre na hora de início (mesmo que o app tenha ficado aberto e a tela tenha desligado). Também não abre ao ligar o dispositivo. No Android 11 e posteriores, o botão abre uma lista de apps: procure “ReusePhotoFrame”, toque nele e permita |
   | “Alarmes e lembretes” | Android 12 e posteriores. Sem isso a apresentação começa mesmo assim, mas pode atrasar alguns minutos |
 
 - **Em dispositivos HUAWEI, HONOR, Xiaomi, OPPO, realme, OnePlus e vivo, enquanto o temporizador está em uso, a tela do temporizador mostra “Neste modelo, as configurações de economia de bateria podem impedir que a apresentação apareça após reiniciar e que a tela ligue na hora de início. Na tela que se abre, permita a inicialização automática deste app (na HUAWEI, em “Inicialização de apps”, desligue a chave deste app, deixe “Inicialização automática” ligada e toque em “OK”). Se já permitiu, pode deixar assim” com o botão “Abrir configurações de inicialização automática”** (veja “Inicialização de apps” da HUAWEI acima). O botão abre a tela de configurações de inicialização automática do dispositivo (“Inicialização de apps” na HUAWEI). Permita este app e volte para a tela do temporizador com “Voltar”. Se no seu modelo essa tela não puder abrir, abre-se em vez disso a tela “Informações do app” deste app; procure ali um item como “Bateria”
   - O app não consegue saber se você permitiu, por isso **a mensagem continua aparecendo mesmo depois de permitir**. Se já permitiu, pode deixar assim
   - Na HUAWEI (Android 9), na lista “Inicialização de apps” que se abre, desligue a chave de “ReusePhotoFrame” (passa para “Gerenciar manualmente”), deixe “Inicialização automática” ligada na janela que aparece e toque em “OK”
+  - Na OPPO (Android 16), o botão abre a tela “Informações do app”. No único dispositivo testado, com os dois itens da tabela acima permitidos, a tela ligou na hora de início e a apresentação apareceu cerca de 2 minutos depois de ligar o dispositivo, sem precisar mudar nada aqui
 
 - No Android 5.0 e posteriores, enquanto o temporizador está em uso, aparece um ícone de despertador na barra de status (a próxima hora de início)
 - O temporizador funciona pelo relógio do dispositivo. Verifique se a data, a hora e o fuso horário do dispositivo estão corretos
@@ -381,6 +375,7 @@ O seletor de hora (Android 9. No Android 4.3, os números são rolados para cima
 
 - Se não houver nenhuma conta do Google no dispositivo, aparece “Não há nenhuma conta do Google sincronizando uma agenda neste dispositivo. Faça login com uma conta do Google. Logo após o login, aguarde um pouco até a agenda sincronizar e escolha novamente”. Toque em “Adicionar uma conta do Google (fazer login)” e faça login
 - **Logo após o login, pode levar alguns minutos até os eventos chegarem ao dispositivo (sincronização).** Se a conta não aparecer na lista, aguarde um pouco, depois toque em “Eventos: Desligados” e escolha novamente
+- **Em dispositivos com Android 4.3, talvez não seja possível adicionar uma nova conta do Google** (no único dispositivo testado, o login falhou na tela de login do Android; 2026-12-10). É possível exibir os eventos de uma conta que já esteja no dispositivo
 - São lidos os eventos que chegaram ao dispositivo pela **sincronização da conta do Google do dispositivo**. Este app não vai buscá-los na Internet. Em “Configurações” → “Contas” do dispositivo, verifique se a sincronização de “Agenda” está ativada para essa conta
 - **Os eventos adicionados no Google Agenda podem não chegar sozinhos ao dispositivo.** Em tablets antigos, a sincronização automática pode estar desativada ou parada há muito tempo (nos dispositivos com Android 4.3 e 9 que testamos, os eventos só chegaram depois de sincronizar à mão). Abra “Configurações” → “Contas” → “Google” → essa conta e toque em “Sincronizar agora” para recebê-los. Se for colocar o dispositivo como porta-retratos, **ative a sincronização automática** em “Configurações” → “Contas”
 - Só são exibidas as agendas da conta escolhida que estão configuradas para “aparecer” no app Google Agenda. Para ocultar uma agenda, desative a exibição dela no app de agenda
@@ -430,7 +425,7 @@ O quadro no canto superior direito mostra itens como estes.
 | A apresentação não aparece de manhã (na hora de início) | No Android 10 e posteriores, verifique se a tela do temporizador mostra “Para ligar a tela na hora de início…” e, se sim, toque no botão para permitir. Verifique também na tela do temporizador se “Usar o temporizador” e esse dia estão marcados e se a hora do dispositivo está correta |
 | Depois de escolher “Exibir os eventos de hoje”, a lista de contas ou os eventos não aparecem | Em “Configurações” → “Contas” → “Google”, verifique se a sincronização de “Agenda” está ativada para essa conta. Logo após o login, aguarde alguns minutos e escolha novamente. Se os eventos de hoje também não aparecem no app de agenda, a sincronização do dispositivo está parada; abra essa conta e toque em “Sincronizar agora” (“Eventos de hoje” no §5). Se os eventos aparecem no app de agenda mas não aqui, verifique se a agenda está configurada para “aparecer” no app de agenda |
 | Aparece “Não é possível exibir os eventos porque falta a permissão para ler a agenda” (Android 6.0 e posteriores) | Toque de novo em “Eventos: Desligados”, escolha “Exibir os eventos de hoje” e toque em “Permitir”. Se tiver escolhido “Não perguntar novamente”, permita “Agenda” em “Configurações” → “Apps” → “ReusePhotoFrame” → “Permissões” |
-| Os eventos não aparecem num dispositivo antigo (Android 4.x) | A sincronização da agenda da conta do Google funcionou mesmo num dispositivo com Android 4.3 (2026-12-08). Mas, se a sincronização automática estiver desativada, os eventos não chegam. Ative-a em “Configurações” → “Contas”, ou toque em “Atualizar” no menu do app de agenda. Verifique se os eventos de hoje aparecem no app de agenda |
+| Os eventos não aparecem num dispositivo antigo (Android 4.x) | A sincronização da agenda da conta do Google funcionou mesmo num dispositivo com Android 4.3 (2026-12-08). Mas, se a sincronização automática estiver desativada, os eventos não chegam. Ative-a em “Configurações” → “Contas”, ou toque em “Atualizar” no menu do app de agenda. Verifique se os eventos de hoje aparecem no app de agenda. Se não conseguir adicionar uma nova conta, escolha uma que já esteja no dispositivo (“Eventos de hoje” no §5) |
 | O manual do usuário ou a política de privacidade de “Sobre este app” não abre e aparece “Sua conexão não é particular” ou parecido (dispositivos anteriores ao Android 7.1) | Os dispositivos antigos não conseguem verificar o certificado do site que hospeda as páginas (GitHub Pages) (verificado com o Chrome num dispositivo com Android 4.3 em 2026-12-09. Não é um problema do app; veja o aviso exibido antes de abrir). Abra as mesmas páginas ([Manual do usuário](https://publicappssuu.github.io/ReusePhotoFrame-Docs/pt/manual/), [Política de privacidade](https://publicappssuu.github.io/ReusePhotoFrame-Docs/pt/privacy-policy/)) no navegador de um smartphone ou computador |
 | Alguns vídeos não são exibidos | Os vídeos que o dispositivo não consegue reproduzir são pulados (§1, §5). Dispositivos antigos podem não reproduzir vídeos de smartphones recentes (H.265, etc.). Converta-os para mp4 H.264 num computador, por exemplo |
 
