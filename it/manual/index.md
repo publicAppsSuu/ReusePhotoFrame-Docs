@@ -27,7 +27,7 @@ Come usare l’app che **riutilizza come cornice digitale un tablet Android che 
 1. [Dispositivi compatibili](#1-dispositivi-compatibili)
 2. [Installare l’app](#2-installare-lapp)
 3. [Aprire l’app e la schermata delle impostazioni](#3-aprire-lapp-e-la-schermata-delle-impostazioni)
-4. [Scegliere le posizioni delle foto](#4-scegliere-le-posizioni-delle-foto)
+4. [Scegliere le cartelle di foto e video](#4-scegliere-le-cartelle-di-foto-e-video)
 5. [Presentazione](#5-presentazione)
 6. [Risoluzione dei problemi](#6-risoluzione-dei-problemi)
 7. [Foto e informazioni personali](#7-foto-e-informazioni-personali)
@@ -66,7 +66,7 @@ Installa l’app dal Google Play Store.
 ## 3. Aprire l’app e la schermata delle impostazioni
 {: id="3-aprire-lapp-e-la-schermata-delle-impostazioni"}
 
-- **La prima volta che apri l’app** (quando non è ancora stata scelta alcuna posizione delle foto), si apre la **schermata delle impostazioni**. Scegli le posizioni e tocca «Avvia presentazione»
+- **La prima volta che apri l’app** (quando non è ancora stata scelta alcuna posizione delle foto), si apre la **schermata delle impostazioni**. Scegli le cartelle di foto e video e tocca «Avvia presentazione»
 - **Dalla seconda volta, la presentazione parte appena apri l’app** (§5). Per andare alla schermata delle impostazioni, tocca lo schermo della presentazione e scegli «**Impostazioni**» nel menu che compare
 
 La schermata delle impostazioni è così (dopo aver scelto le posizioni delle foto).
@@ -80,11 +80,11 @@ La schermata delle impostazioni è così (dopo aver scelto le posizioni delle fo
 
 | Cosa viene mostrato | Significato |
 |---|---|
-| Non è stata ancora scelta alcuna posizione delle foto | L’app viene aperta per la prima volta. Tocca «Scegli le posizioni delle foto» (§4) |
+| Non è stata ancora scelta alcuna cartella di foto o video | L’app viene aperta per la prima volta. Tocca «Scegli le cartelle di foto e video» (§4) |
 | Cartelle nella presentazione: N | Il numero di cartelle selezionate nel §4. Sotto compaiono i nomi delle prime 3 (le altre come «Altre N»). Le cartelle sotto una cartella selezionata non vengono contate qui |
 | Conteggio di foto e video… | L’app sta leggendo le cartelle. Sui dispositivi meno recenti con molte foto richiede un po’ di tempo |
 | Foto: N · Video: N | Il numero di foto e video della presentazione (compresi quelli delle cartelle sotto le cartelle selezionate) |
-| Nessuna foto o video trovato. Scegli di nuovo le posizioni | Le cartelle selezionate non contengono foto o video che si possano mostrare. Vedi il §6 |
+| Nessuna foto o video trovato. Scegli di nuovo le cartelle | Le cartelle selezionate non contengono foto o video che si possano mostrare. Vedi il §6 |
 | «Ordine: Casuale» | L’ordine in cui vengono mostrati foto e video. Toccalo per aprire l’elenco «Ordine» e sceglierne uno (tabella sotto) |
 | «Durata di visualizzazione: 10 s» | Per quanto tempo viene mostrata ogni foto. Toccala per aprire l’elenco «Durata di visualizzazione» e scegliere 5 s, 10 s, 30 s, 1 min, 5 min o 10 min. Predefinita: 10 s. I video vengono sempre riprodotti fino alla fine, qualunque sia la durata di visualizzazione (§5) |
 | «Transizione: Dissolvenza» | Come una foto cambia nella successiva. Toccala per aprire l’elenco «Transizione delle foto» e sceglierne una (tabella sotto). Predefinita: Dissolvenza |
@@ -120,16 +120,16 @@ Scegli la transizione delle foto tra queste 6. Predefinita: Dissolvenza.
 - Lo schermo non si spegne mentre questa schermata è aperta (così il dispositivo può restare come cornice digitale)
 - Le posizioni, l’ordine, la durata di visualizzazione, la transizione, il timer e gli eventi scelti vengono conservati quando chiudi l’app
 
-## 4. Scegliere le posizioni delle foto
-{: id="4-scegliere-le-posizioni-delle-foto"}
+## 4. Scegliere le cartelle di foto e video
+{: id="4-scegliere-le-cartelle-di-foto-e-video"}
 
-Tocca «**Scegli le posizioni delle foto**» nella schermata delle impostazioni («**Cambia le posizioni delle foto**» dalla seconda volta) per aprire la **schermata dell’albero delle cartelle**.
+Tocca «**Scegli le cartelle di foto e video**» nella schermata delle impostazioni per aprire la **schermata dell’albero delle cartelle**.
 Come nella schermata in cui si scelgono le funzioni da installare quando si installa un programma su un computer, **seleziona le cartelle da mostrare nella presentazione. Puoi sceglierne quante vuoi.**
 
 In cima alla schermata c’è scritto «Seleziona le cartelle da mostrare nella presentazione. Vengono mostrate anche le cartelle sotto una cartella selezionata (anche quelle create in seguito). Tocca un nome per aprirlo».
 
 ```
-  Scegli le posizioni delle foto
+  Scegli le cartelle di foto e video
   ──────────────────────────
   − [▪] Memoria del dispositivo
       ＋ [ ] Alarms
@@ -291,7 +291,7 @@ Messaggi che compaiono.
 | Cosa viene mostrato | Significato |
 |---|---|
 | Lettura delle foto… | La presentazione è appena partita e le posizioni vengono lette. Sui dispositivi meno recenti con molte foto richiede un po’ di tempo |
-| Non ci sono foto o video da mostrare. Tocca lo schermo e scegli di nuovo le posizioni da «Impostazioni» | Nelle posizioni non ci sono foto o video, oppure nessuno può essere letto (riprodotto). L’app le rilegge ogni minuto, quindi se le foto tornano (ad esempio reinserendo la scheda SD), la presentazione parte da sola. Vedi il §6 |
+| Non ci sono foto o video da mostrare. Tocca lo schermo e scegli di nuovo le cartelle da «Impostazioni» | Nelle posizioni non ci sono foto o video, oppure nessuno può essere letto (riprodotto). L’app le rilegge ogni minuto, quindi se le foto tornano (ad esempio reinserendo la scheda SD), la presentazione parte da sola. Vedi il §6 |
 | Il NAS non è raggiungibile. Controlla l’alimentazione del NAS e il Wi-Fi. Le foto compariranno non appena sarà raggiungibile | Nelle cartelle del dispositivo non ci sono foto o video da mostrare, e nemmeno le posizioni del NAS possono essere lette (NAS non raggiungibile, cartella sul NAS rinominata o eliminata, oppure password del NAS cambiata). L’app si riconnette ogni minuto. Vedi il §6 |
 | Impossibile aprire le cartelle perché manca l’autorizzazione a leggere le foto | Su Android da 6.0 a 10, l’autorizzazione è stata revocata nelle «Impostazioni» del dispositivo. Vedi il §6 |
 | Fermato dal timer. Le foto torneranno all’ora di inizio | È la fascia di arresto del timer e lo schermo è nero. Compare insieme al menu solo quando tocchi lo schermo («Timer» più sotto) |
@@ -402,20 +402,20 @@ Il riquadro in alto a destra mostra elementi come questi.
 
 | Cosa è successo | Cosa fare |
 |---|---|
-| Compare «Nessuna foto o video trovato. Scegli di nuovo le posizioni» | Verifica che le cartelle selezionate contengano foto e video in un formato che si possa mostrare (§1). Seleziona le cartelle che li contengono |
-| «Non trovato» dopo aver aggiornato il dispositivo ad Android 11 | Il modo di scegliere le cartelle fino ad Android 10 non funziona più dalla 11. Tocca «Cambia le posizioni delle foto», aggiungi di nuovo le cartelle con «Aggiungi cartella» e tocca «Conferma». Le cartelle scelte fino ad Android 10 scompaiono così dall’elenco |
+| Compare «Nessuna foto o video trovato. Scegli di nuovo le cartelle» | Verifica che le cartelle selezionate contengano foto e video in un formato che si possa mostrare (§1). Seleziona le cartelle che li contengono |
+| Compare «Nessuna foto o video trovato» dopo aver aggiornato il dispositivo ad Android 11 | Il modo di scegliere le cartelle fino ad Android 10 non funziona più dalla 11. Tocca «Scegli le cartelle di foto e video», aggiungi di nuovo le cartelle con «Aggiungi cartella» e tocca «Conferma». Le cartelle scelte fino ad Android 10 scompaiono così dall’elenco |
 | Nella schermata delle impostazioni o nella presentazione compare «Impossibile aprire le cartelle perché manca l’autorizzazione a leggere le foto» (Android da 6.0 a 10) | L’autorizzazione «Spazio di archiviazione» di questa app è stata revocata nelle «Impostazioni» del dispositivo. Consentila di nuovo come nella riga successiva |
-| Compare «Impossibile aprire le cartelle perché manca l’autorizzazione a leggere le foto» o «Senza l’autorizzazione a leggere le foto, le cartelle di questo dispositivo non possono essere lette. Puoi comunque aggiungere cartelle condivise di un NAS» (Android da 6.0 a 10) | Tocca di nuovo «Scegli le posizioni delle foto», poi «Consenti». Se avevi scelto «Non chiedere più», consenti «Spazio di archiviazione» in «Impostazioni» → «App» → «ReusePhotoFrame» → «Autorizzazioni» |
+| Compare «Impossibile aprire le cartelle perché manca l’autorizzazione a leggere le foto» o «Senza l’autorizzazione a leggere le foto, le cartelle di questo dispositivo non possono essere lette. Puoi comunque aggiungere cartelle condivise di un NAS» (Android da 6.0 a 10) | Tocca di nuovo «Scegli le cartelle di foto e video», poi «Consenti». Se avevi scelto «Non chiedere più», consenti «Spazio di archiviazione» in «Impostazioni» → «App» → «ReusePhotoFrame» → «Autorizzazioni» |
 | L’albero mostra «Memoria del dispositivo non trovata» (Android da 4.3 a 10) | La memoria del dispositivo non può essere letta. Se il dispositivo è collegato a un computer come «archivio USB», scollegalo. Riavvia il dispositivo |
 | La scheda SD non compare (Android da 4.3 a 10) | Su alcuni modelli la posizione della scheda SD non viene trovata. Per ora non può essere scelta; comunica allo sviluppatore il nome del modello |
 | Toccando il nome di una cartella scompare solo «＋» e non compare nulla | Quella cartella non contiene più cartelle (oppure le regole del dispositivo non permettono di guardarci dentro). Se contiene foto, basta selezionare quella cartella |
 | Dopo aver scelto Per data di scatto, «Lettura delle foto…» resta a lungo | Ogni foto viene aperta per leggerne la data di scatto. Con molte foto richiede tempo sui dispositivi meno recenti. Attendi, oppure scegli l’ordine Casuale o Per nome nella schermata delle impostazioni |
 | Il conteggio richiede molto tempo | Con molte foto richiede tempo sui dispositivi meno recenti. Deselezionare le cartelle non mostrate lo velocizza (le cartelle non selezionate non vengono lette) |
 | «Avvia presentazione» non si può toccare | Attendi la fine del conteggio delle foto. Se dopo continua a non potersi toccare, nelle posizioni non ci sono foto o video |
-| La presentazione mostra «Non ci sono foto o video da mostrare. Tocca lo schermo e scegli di nuovo le posizioni da «Impostazioni»» | Le foto e i video sono stati eliminati, la scheda SD è stata rimossa, oppure nessuno può essere letto o riprodotto. Tocca lo schermo, scegli «Impostazioni» nel menu e controlla il numero di foto |
+| La presentazione mostra «Non ci sono foto o video da mostrare. Tocca lo schermo e scegli di nuovo le cartelle da «Impostazioni»» | Le foto e i video sono stati eliminati, la scheda SD è stata rimossa, oppure nessuno può essere letto o riprodotto. Tocca lo schermo, scegli «Impostazioni» nel menu e controlla il numero di foto |
 | La schermata delle impostazioni mostra «Impossibile contare perché il NAS non è raggiungibile. Controlla l’alimentazione del NAS e il Wi-Fi» | Le foto e i video sono solo su un NAS e il NAS non è raggiungibile. Controlla l’alimentazione del NAS e il Wi-Fi, poi riapri la schermata delle impostazioni per contare (non serve scegliere di nuovo le posizioni) |
 | Dopo il nome del NAS compare «(non raggiungibile)» | Il NAS è spento, il dispositivo non è sul Wi-Fi di casa, oppure la password del NAS è stata cambiata. Controlla l’alimentazione e il Wi-Fi e tocca il nome (per rileggerlo). Se hai cambiato la password, tieni premuto il nome e scegli «Cambia nome utente e password» |
-| La presentazione mostra «Il NAS non è raggiungibile. Controlla l’alimentazione del NAS e il Wi-Fi. Le foto compariranno non appena sarà raggiungibile» | Il NAS è spento o in standby, oppure il dispositivo non è sul Wi-Fi di casa. Quando alimentazione e Wi-Fi sono a posto, parte entro un minuto. **Se compare anche con alimentazione e Wi-Fi a posto**, una cartella delle posizioni sul NAS è stata rinominata o eliminata, oppure la password del NAS è stata cambiata. Tocca lo schermo, scegli «Impostazioni» e scegli di nuovo le posizioni nella schermata dell’albero (per la password, tieni premuto il nome del NAS e scegli «Cambia nome utente e password»; per una cartella, «Rimuovi» il NAS e aggiungilo di nuovo) |
+| La presentazione mostra «Il NAS non è raggiungibile. Controlla l’alimentazione del NAS e il Wi-Fi. Le foto compariranno non appena sarà raggiungibile» | Il NAS è spento o in standby, oppure il dispositivo non è sul Wi-Fi di casa. Quando alimentazione e Wi-Fi sono a posto, parte entro un minuto. **Se compare anche con alimentazione e Wi-Fi a posto**, una cartella delle posizioni sul NAS è stata rinominata o eliminata, oppure la password del NAS è stata cambiata. Tocca lo schermo, scegli «Impostazioni» e scegli di nuovo le cartelle di foto e video nella schermata dell’albero (per la password, tieni premuto il nome del NAS e scegli «Cambia nome utente e password»; per una cartella, «Rimuovi» il NAS e aggiungilo di nuovo) |
 | Le foto del NAS non compaiono più nella presentazione (compaiono solo quelle del dispositivo) | Il NAS non è raggiungibile (come nella riga precedente). Appena è raggiungibile, le sue foto vengono mostrate dal giro successivo |
 | Lo schermo diventa nero per circa 20 secondi su un video del NAS, poi passa al successivo | La lettura dal NAS è troppo lenta e la riproduzione non parte. Sui dispositivi meno recenti in Wi-Fi, i video grandi (4K, ecc.) potrebbero non essere letti in tempo. Riducili (mp4 H.264 in Full HD o meno) oppure toglili dalle posizioni. Se i video del dispositivo vengono riprodotti ma quelli del NAS no, verifica anche che il NAS sia raggiungibile (righe precedenti) |
 | Alcune foto non vengono mostrate | Le foto danneggiate e quelle in altri formati (§1) vengono saltate. Verifica che si aprano su un computer |

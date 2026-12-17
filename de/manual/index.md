@@ -27,7 +27,7 @@ Sie richtet sich an den Besitzer des Geräts (die Person, die festlegt, wo die F
 1. [Geeignete Geräte](#1-geeignete-geräte)
 2. [Die App installieren](#2-die-app-installieren)
 3. [Die App öffnen und der Einstellungsbildschirm](#3-die-app-öffnen-und-der-einstellungsbildschirm)
-4. [Fotospeicherorte auswählen](#4-fotospeicherorte-auswählen)
+4. [Foto- und Videoordner auswählen](#4-foto--und-videoordner-auswählen)
 5. [Diashow](#5-diashow)
 6. [Fehlerbehebung](#6-fehlerbehebung)
 7. [Fotos und persönliche Daten](#7-fotos-und-persönliche-daten)
@@ -66,7 +66,7 @@ Installieren Sie die App aus dem Google Play Store.
 ## 3. Die App öffnen und der Einstellungsbildschirm
 {: id="3-die-app-öffnen-und-der-einstellungsbildschirm"}
 
-- **Beim ersten Öffnen der App** (solange noch kein Fotospeicherort gewählt ist) öffnet sich der **Einstellungsbildschirm**. Wählen Sie die Speicherorte und tippen Sie auf „Diashow starten“
+- **Beim ersten Öffnen der App** (solange noch kein Fotospeicherort gewählt ist) öffnet sich der **Einstellungsbildschirm**. Wählen Sie die Foto- und Videoordner und tippen Sie auf „Diashow starten“
 - **Ab dem zweiten Mal startet die Diashow, sobald Sie die App öffnen** (§5). Zum Einstellungsbildschirm gelangen Sie, indem Sie auf den Diashow-Bildschirm tippen und im erscheinenden Menü „**Einstellungen**“ wählen
 
 Der Einstellungsbildschirm sieht so aus (nachdem die Fotospeicherorte gewählt wurden).
@@ -80,11 +80,11 @@ Der Einstellungsbildschirm sieht so aus (nachdem die Fotospeicherorte gewählt w
 
 | Anzeige | Bedeutung |
 |---|---|
-| Es wurde noch kein Fotospeicherort ausgewählt | Die App wurde zum ersten Mal geöffnet. Tippen Sie auf „Fotospeicherorte auswählen“ (§4) |
+| Es wurde noch kein Foto- oder Videoordner ausgewählt | Die App wurde zum ersten Mal geöffnet. Tippen Sie auf „Foto- und Videoordner auswählen“ (§4) |
 | Ordner in der Diashow: N | Die Anzahl der Ordner, die Sie in §4 markiert haben. Darunter stehen die Namen der ersten 3 (die übrigen als „N weitere“). Ordner unter einem markierten Ordner werden hier nicht mitgezählt |
 | Fotos und Videos werden gezählt… | Die App liest die Ordner. Auf älteren Geräten mit vielen Fotos dauert das etwas |
 | Fotos: N · Videos: N | Die Anzahl der Fotos und Videos für die Diashow (einschließlich der Ordner unter den markierten Ordnern) |
-| Es wurden keine Fotos oder Videos gefunden. Bitte wählen Sie die Speicherorte neu aus | Die markierten Ordner enthalten keine anzeigbaren Fotos oder Videos. Siehe §6 |
+| Es wurden keine Fotos oder Videos gefunden. Bitte wählen Sie die Ordner neu aus | Die markierten Ordner enthalten keine anzeigbaren Fotos oder Videos. Siehe §6 |
 | „Reihenfolge: Zufällig“ | Die Reihenfolge, in der Fotos und Videos gezeigt werden. Tippen Sie darauf, um die Liste „Reihenfolge“ zu öffnen, und wählen Sie einen Eintrag (Tabelle unten) |
 | „Anzeigedauer: 10 Sek.“ | Wie lange jedes Foto zu sehen ist. Tippen Sie darauf, um die Liste „Anzeigedauer“ zu öffnen, und wählen Sie 5 Sek., 10 Sek., 30 Sek., 1 Min., 5 Min. oder 10 Min. Standard ist 10 Sek. Videos werden unabhängig von der Anzeigedauer immer bis zum Ende abgespielt (§5) |
 | „Übergang: Überblenden“ | Wie ein Foto zum nächsten wechselt. Tippen Sie darauf, um die Liste „Fotoübergang“ zu öffnen, und wählen Sie einen Eintrag (Tabelle unten). Standard ist Überblenden |
@@ -120,16 +120,16 @@ Wählen Sie den Fotoübergang aus diesen 6. Standard ist Überblenden.
 - Solange dieser Bildschirm geöffnet ist, schaltet sich der Bildschirm nicht aus (damit das Gerät als Bilderrahmen stehen bleiben kann)
 - Die gewählten Speicherorte, Reihenfolge, Anzeigedauer, Übergang, Timer und Termine bleiben nach dem Schließen der App erhalten
 
-## 4. Fotospeicherorte auswählen
-{: id="4-fotospeicherorte-auswählen"}
+## 4. Foto- und Videoordner auswählen
+{: id="4-foto--und-videoordner-auswählen"}
 
-Tippen Sie im Einstellungsbildschirm auf „**Fotospeicherorte auswählen**“ (ab dem zweiten Mal „**Fotospeicherorte ändern**“), um den **Ordnerbaum-Bildschirm** zu öffnen.
+Tippen Sie im Einstellungsbildschirm auf „**Foto- und Videoordner auswählen**“, um den **Ordnerbaum-Bildschirm** zu öffnen.
 Ähnlich wie beim Auswählen der zu installierenden Funktionen bei einer Software auf dem Computer **markieren Sie die Ordner für die Diashow. Sie können beliebig viele wählen.**
 
 Oben auf dem Bildschirm steht „Markieren Sie die Ordner für die Diashow. Die Ordner unter einem markierten Ordner werden ebenfalls angezeigt (auch später erstellte). Tippen Sie auf einen Namen, um ihn zu öffnen“.
 
 ```
-  Fotospeicherorte auswählen
+  Foto- und Videoordner auswählen
   ──────────────────────────
   − [▪] Gerätespeicher
       ＋ [ ] Alarms
@@ -291,7 +291,7 @@ Angezeigte Meldungen.
 | Anzeige | Bedeutung |
 |---|---|
 | Fotos werden gelesen… | Die Diashow hat gerade begonnen, die Speicherorte werden gelesen. Auf älteren Geräten mit vielen Fotos dauert das etwas |
-| Es gibt keine Fotos oder Videos zum Anzeigen. Tippen Sie auf den Bildschirm und wählen Sie die Speicherorte unter „Einstellungen“ neu aus | In den Speicherorten gibt es keine Fotos oder Videos, oder keines lässt sich lesen (abspielen). Die App liest sie jede Minute neu; kommen die Fotos zurück (z. B. nach erneutem Einsetzen der SD-Karte), startet die Diashow von selbst. Siehe §6 |
+| Es gibt keine Fotos oder Videos zum Anzeigen. Tippen Sie auf den Bildschirm und wählen Sie die Ordner unter „Einstellungen“ neu aus | In den Speicherorten gibt es keine Fotos oder Videos, oder keines lässt sich lesen (abspielen). Die App liest sie jede Minute neu; kommen die Fotos zurück (z. B. nach erneutem Einsetzen der SD-Karte), startet die Diashow von selbst. Siehe §6 |
 | Das NAS ist nicht erreichbar. Bitte prüfen Sie die Stromversorgung des NAS und das WLAN. Die Fotos erscheinen, sobald es erreichbar ist | In Gerätordnern gibt es keine anzeigbaren Fotos oder Videos, und auch die NAS-Speicherorte lassen sich nicht lesen (NAS nicht erreichbar, ein Ordner auf dem NAS wurde umbenannt oder gelöscht, oder das NAS-Passwort wurde geändert). Die App verbindet sich jede Minute neu. Siehe §6 |
 | Ordner können nicht geöffnet werden, da die Berechtigung zum Lesen von Fotos fehlt | Unter Android 6.0 bis 10 wurde die Berechtigung in den „Einstellungen“ des Geräts entzogen. Siehe §6 |
 | Vom Timer angehalten. Zur Startzeit erscheinen die Fotos wieder | Es ist Stoppzeit des Timers, und der Bildschirm ist schwarz. Wird nur beim Tippen auf den Bildschirm zusammen mit dem Menü angezeigt („Timer“ unten) |
@@ -402,20 +402,20 @@ Das Feld oben rechts zeigt Einträge wie diese.
 
 | Was passiert ist | Was tun |
 |---|---|
-| „Es wurden keine Fotos oder Videos gefunden. Bitte wählen Sie die Speicherorte neu aus“ erscheint | Prüfen Sie, ob die markierten Ordner Fotos und Videos in einem anzeigbaren Format (§1) enthalten. Markieren Sie die Ordner, die welche enthalten |
-| Nach dem Update des Geräts auf Android 11 heißt es „nicht gefunden“ | Die Ordnerauswahl bis Android 10 funktioniert ab 11 nicht mehr. Tippen Sie auf „Fotospeicherorte ändern“, fügen Sie die Ordner mit „Ordner hinzufügen“ neu hinzu und tippen Sie auf „Übernehmen“. Die bis Android 10 gewählten Ordner verschwinden dabei aus der Liste |
+| „Es wurden keine Fotos oder Videos gefunden. Bitte wählen Sie die Ordner neu aus“ erscheint | Prüfen Sie, ob die markierten Ordner Fotos und Videos in einem anzeigbaren Format (§1) enthalten. Markieren Sie die Ordner, die welche enthalten |
+| Nach dem Update des Geräts auf Android 11 erscheint „Es wurden keine Fotos oder Videos gefunden“ | Die Ordnerauswahl bis Android 10 funktioniert ab 11 nicht mehr. Tippen Sie auf „Foto- und Videoordner auswählen“, fügen Sie die Ordner mit „Ordner hinzufügen“ neu hinzu und tippen Sie auf „Übernehmen“. Die bis Android 10 gewählten Ordner verschwinden dabei aus der Liste |
 | Im Einstellungsbildschirm oder in der Diashow erscheint „Ordner können nicht geöffnet werden, da die Berechtigung zum Lesen von Fotos fehlt“ (Android 6.0 bis 10) | Die Berechtigung „Speicher“ dieser App wurde in den „Einstellungen“ des Geräts entzogen. Erlauben Sie sie wie in der nächsten Zeile erneut |
-| „Ordner können nicht geöffnet werden, da die Berechtigung zum Lesen von Fotos fehlt“ oder „Ohne Berechtigung zum Lesen von Fotos können die Ordner auf diesem Gerät nicht gelesen werden. Freigegebene Ordner auf einem NAS können Sie trotzdem hinzufügen“ erscheint (Android 6.0 bis 10) | Tippen Sie erneut auf „Fotospeicherorte auswählen“ und dann auf „Zulassen“. Hatten Sie „Nicht mehr fragen“ gewählt, erlauben Sie „Speicher“ unter „Einstellungen“ → „Apps“ → „ReusePhotoFrame“ → „Berechtigungen“ |
+| „Ordner können nicht geöffnet werden, da die Berechtigung zum Lesen von Fotos fehlt“ oder „Ohne Berechtigung zum Lesen von Fotos können die Ordner auf diesem Gerät nicht gelesen werden. Freigegebene Ordner auf einem NAS können Sie trotzdem hinzufügen“ erscheint (Android 6.0 bis 10) | Tippen Sie erneut auf „Foto- und Videoordner auswählen“ und dann auf „Zulassen“. Hatten Sie „Nicht mehr fragen“ gewählt, erlauben Sie „Speicher“ unter „Einstellungen“ → „Apps“ → „ReusePhotoFrame“ → „Berechtigungen“ |
 | Der Baum zeigt „Der Gerätespeicher wurde nicht gefunden“ (Android 4.3 bis 10) | Der Gerätespeicher lässt sich nicht lesen. Ist das Gerät als „USB-Speicher“ mit einem Computer verbunden, trennen Sie es. Starten Sie das Gerät neu |
 | Die SD-Karte erscheint nicht (Android 4.3 bis 10) | Bei manchen Modellen lässt sich der Ort der SD-Karte nicht ermitteln. Sie kann derzeit nicht gewählt werden; teilen Sie dem Entwickler bitte den Modellnamen mit |
 | Tippen auf einen Ordnernamen lässt nur „＋“ verschwinden, und es erscheint nichts | In diesem Ordner gibt es keine weiteren Ordner (oder die Regeln des Geräts erlauben keinen Einblick). Enthält er Fotos, markieren Sie einfach diesen Ordner |
 | Nach der Wahl von Nach Aufnahmedatum steht lange „Fotos werden gelesen…“ | Jedes Foto wird geöffnet, um das Aufnahmedatum zu lesen. Bei vielen Fotos dauert das auf älteren Geräten. Warten Sie, oder wählen Sie im Einstellungsbildschirm die Reihenfolge Zufällig oder Nach Name |
 | Das Zählen dauert lange | Bei vielen Fotos dauert es auf älteren Geräten. Heben Sie die Markierung nicht gezeigter Ordner auf, dann geht es schneller (nicht markierte Ordner werden nicht gelesen) |
 | „Diashow starten“ lässt sich nicht antippen | Warten Sie, bis die Fotos gezählt sind. Geht es danach immer noch nicht, gibt es in den Speicherorten keine Fotos oder Videos |
-| Die Diashow zeigt „Es gibt keine Fotos oder Videos zum Anzeigen. Tippen Sie auf den Bildschirm und wählen Sie die Speicherorte unter „Einstellungen“ neu aus“ | Die Fotos und Videos wurden gelöscht, die SD-Karte entnommen, oder keines lässt sich lesen oder abspielen. Tippen Sie auf den Bildschirm, wählen Sie im Menü „Einstellungen“ und prüfen Sie die Anzahl der Fotos |
+| Die Diashow zeigt „Es gibt keine Fotos oder Videos zum Anzeigen. Tippen Sie auf den Bildschirm und wählen Sie die Ordner unter „Einstellungen“ neu aus“ | Die Fotos und Videos wurden gelöscht, die SD-Karte entnommen, oder keines lässt sich lesen oder abspielen. Tippen Sie auf den Bildschirm, wählen Sie im Menü „Einstellungen“ und prüfen Sie die Anzahl der Fotos |
 | Der Einstellungsbildschirm zeigt „Zählen nicht möglich, da das NAS nicht erreichbar ist. Bitte prüfen Sie die Stromversorgung des NAS und das WLAN“ | Die Fotos und Videos liegen nur auf einem NAS, und das NAS ist nicht erreichbar. Prüfen Sie Stromversorgung des NAS und WLAN und öffnen Sie den Einstellungsbildschirm erneut, um zu zählen (die Speicherorte müssen nicht neu gewählt werden) |
 | Nach dem NAS-Namen steht „(nicht erreichbar)“ | Das NAS ist aus, das Gerät ist nicht im WLAN zu Hause, oder das NAS-Passwort wurde geändert. Prüfen Sie Strom und WLAN und tippen Sie auf den Namen (um neu zu lesen). Haben Sie das Passwort geändert, drücken Sie lange auf den Namen und wählen Sie „Benutzername und Passwort ändern“ |
-| Die Diashow zeigt „Das NAS ist nicht erreichbar. Bitte prüfen Sie die Stromversorgung des NAS und das WLAN. Die Fotos erscheinen, sobald es erreichbar ist“ | Das NAS ist aus oder im Ruhezustand, oder das Gerät ist nicht im WLAN zu Hause. Sind Strom und WLAN in Ordnung, startet sie innerhalb einer Minute. **Erscheint die Meldung, obwohl Strom und WLAN in Ordnung sind**, wurde ein Speicherort-Ordner auf dem NAS umbenannt oder gelöscht, oder das NAS-Passwort wurde geändert. Tippen Sie auf den Bildschirm, wählen Sie „Einstellungen“ und wählen Sie die Speicherorte im Baum-Bildschirm neu (beim Passwort lange auf den NAS-Namen drücken und „Benutzername und Passwort ändern“ wählen; bei einem Ordner das NAS mit „Entfernen“ entfernen und neu hinzufügen) |
+| Die Diashow zeigt „Das NAS ist nicht erreichbar. Bitte prüfen Sie die Stromversorgung des NAS und das WLAN. Die Fotos erscheinen, sobald es erreichbar ist“ | Das NAS ist aus oder im Ruhezustand, oder das Gerät ist nicht im WLAN zu Hause. Sind Strom und WLAN in Ordnung, startet sie innerhalb einer Minute. **Erscheint die Meldung, obwohl Strom und WLAN in Ordnung sind**, wurde ein Speicherort-Ordner auf dem NAS umbenannt oder gelöscht, oder das NAS-Passwort wurde geändert. Tippen Sie auf den Bildschirm, wählen Sie „Einstellungen“ und wählen Sie die Foto- und Videoordner im Baum-Bildschirm neu (beim Passwort lange auf den NAS-Namen drücken und „Benutzername und Passwort ändern“ wählen; bei einem Ordner das NAS mit „Entfernen“ entfernen und neu hinzufügen) |
 | NAS-Fotos erscheinen nicht mehr in der Diashow (nur die Fotos des Geräts) | Das NAS ist nicht erreichbar (wie in der Zeile darüber). Sobald es erreichbar ist, werden seine Fotos ab der nächsten Runde gezeigt |
 | Bei einem NAS-Video wird der Bildschirm etwa 20 Sekunden schwarz, dann geht es weiter | Das Lesen vom NAS ist zu langsam, und die Wiedergabe startet nicht. Auf älteren Geräten im WLAN lassen sich große Videos (4K usw.) eventuell nicht rechtzeitig lesen. Verkleinern Sie sie (H.264-mp4 in Full HD oder kleiner) oder entfernen Sie sie aus den Speicherorten. Spielen Gerätvideos, NAS-Videos aber nicht, prüfen Sie auch, ob das NAS erreichbar ist (Zeilen darüber) |
 | Manche Fotos werden nicht gezeigt | Beschädigte Fotos und Fotos in anderen Formaten (§1) werden übersprungen. Prüfen Sie, ob sie sich auf einem Computer öffnen lassen |

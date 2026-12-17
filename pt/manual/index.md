@@ -27,7 +27,7 @@ Como usar o app que **reaproveita como porta-retratos digital um tablet Android 
 1. [Dispositivos compatíveis](#1-dispositivos-compatíveis)
 2. [Instalar o app](#2-instalar-o-app)
 3. [Ao abrir o app e a tela de configurações](#3-ao-abrir-o-app-e-a-tela-de-configurações)
-4. [Escolher os locais das fotos](#4-escolher-os-locais-das-fotos)
+4. [Escolher as pastas de fotos e vídeos](#4-escolher-as-pastas-de-fotos-e-vídeos)
 5. [Apresentação](#5-apresentação)
 6. [Solução de problemas](#6-solução-de-problemas)
 7. [Fotos e informações pessoais](#7-fotos-e-informações-pessoais)
@@ -66,7 +66,7 @@ Instale o app pela Google Play Store.
 ## 3. Ao abrir o app e a tela de configurações
 {: id="3-ao-abrir-o-app-e-a-tela-de-configurações"}
 
-- **Na primeira vez que você abre o app** (quando ainda não foi escolhido nenhum local de fotos), abre-se a **tela de configurações**. Escolha os locais e toque em “Iniciar apresentação”
+- **Na primeira vez que você abre o app** (quando ainda não foi escolhido nenhum local de fotos), abre-se a **tela de configurações**. Escolha as pastas de fotos e vídeos e toque em “Iniciar apresentação”
 - **A partir da segunda vez, a apresentação começa assim que você abre o app** (§5). Para ir à tela de configurações, toque na tela da apresentação e escolha “**Configurações**” no menu que aparece
 
 A tela de configurações é assim (depois de escolher os locais das fotos).
@@ -80,11 +80,11 @@ A tela de configurações é assim (depois de escolher os locais das fotos).
 
 | O que aparece | Significado |
 |---|---|
-| Ainda não foi escolhido nenhum local de fotos | O app está sendo aberto pela primeira vez. Toque em “Escolher locais das fotos” (§4) |
+| Ainda não foi escolhida nenhuma pasta de fotos ou vídeos | O app está sendo aberto pela primeira vez. Toque em “Escolher pastas de fotos e vídeos” (§4) |
 | Pastas na apresentação: N | O número de pastas marcadas no §4. Abaixo aparecem os nomes das 3 primeiras (as outras como “Mais N”). As pastas abaixo de uma pasta marcada não são contadas aqui |
 | Contando fotos e vídeos… | O app está lendo as pastas. Em dispositivos antigos com muitas fotos, demora um pouco |
 | Fotos: N · Vídeos: N | O número de fotos e vídeos da apresentação (incluindo os das pastas abaixo das pastas marcadas) |
-| Nenhuma foto ou vídeo encontrado. Escolha os locais novamente | As pastas marcadas não contêm fotos nem vídeos que possam ser exibidos. Veja o §6 |
+| Nenhuma foto ou vídeo encontrado. Escolha as pastas novamente | As pastas marcadas não contêm fotos nem vídeos que possam ser exibidos. Veja o §6 |
 | “Ordem: Aleatória” | A ordem em que as fotos e os vídeos são exibidos. Toque para abrir a lista “Ordem” e escolha uma (tabela abaixo) |
 | “Tempo de exibição: 10 s” | Por quanto tempo cada foto é exibida. Toque para abrir a lista “Tempo de exibição” e escolha 5 s, 10 s, 30 s, 1 min, 5 min ou 10 min. Padrão: 10 s. Os vídeos são sempre reproduzidos até o fim, seja qual for o tempo de exibição (§5) |
 | “Transição: Esmaecer” | Como uma foto muda para a seguinte. Toque para abrir a lista “Transição das fotos” e escolha uma (tabela abaixo). Padrão: Esmaecer |
@@ -120,16 +120,16 @@ Escolha a transição das fotos entre estas 6. Padrão: Esmaecer.
 - A tela não desliga enquanto esta tela está aberta (para o dispositivo poder ficar como porta-retratos)
 - Os locais, a ordem, o tempo de exibição, a transição, o temporizador e os eventos escolhidos são mantidos ao fechar o app
 
-## 4. Escolher os locais das fotos
-{: id="4-escolher-os-locais-das-fotos"}
+## 4. Escolher as pastas de fotos e vídeos
+{: id="4-escolher-as-pastas-de-fotos-e-vídeos"}
 
-Toque em “**Escolher locais das fotos**” na tela de configurações (“**Alterar locais das fotos**” a partir da segunda vez) para abrir a **tela da árvore de pastas**.
+Toque em “**Escolher pastas de fotos e vídeos**” na tela de configurações para abrir a **tela da árvore de pastas**.
 Como na tela em que se escolhem os recursos a instalar ao instalar um programa num computador, **marque as pastas a exibir na apresentação. Você pode escolher quantas quiser.**
 
 No topo da tela está escrito “Marque as pastas a exibir na apresentação. As pastas abaixo de uma pasta marcada também são exibidas (incluindo as criadas depois). Toque num nome para abri-lo”.
 
 ```
-  Escolher locais das fotos
+  Escolher pastas de fotos e vídeos
   ──────────────────────────
   − [▪] Armazenamento do dispositivo
       ＋ [ ] Alarms
@@ -291,7 +291,7 @@ Mensagens que aparecem.
 | O que aparece | Significado |
 |---|---|
 | Lendo fotos… | A apresentação acabou de começar e os locais estão sendo lidos. Em dispositivos antigos com muitas fotos, demora um pouco |
-| Não há fotos nem vídeos para exibir. Toque na tela e escolha os locais novamente em “Configurações” | Não há fotos nem vídeos nos locais, ou nenhum pode ser lido (reproduzido). O app lê de novo a cada minuto, por isso, se as fotos voltarem (por exemplo, ao inserir de novo o cartão SD), a apresentação começa sozinha. Veja o §6 |
+| Não há fotos nem vídeos para exibir. Toque na tela e escolha as pastas novamente em “Configurações” | Não há fotos nem vídeos nos locais, ou nenhum pode ser lido (reproduzido). O app lê de novo a cada minuto, por isso, se as fotos voltarem (por exemplo, ao inserir de novo o cartão SD), a apresentação começa sozinha. Veja o §6 |
 | Não é possível acessar o NAS. Verifique a alimentação do NAS e o Wi-Fi. As fotos aparecerão assim que ele estiver acessível | Não há fotos nem vídeos para exibir nas pastas do dispositivo, e os locais do NAS também não podem ser lidos (NAS inacessível, pasta no NAS renomeada ou excluída, ou senha do NAS alterada). O app reconecta a cada minuto. Veja o §6 |
 | Não é possível abrir as pastas porque falta a permissão para ler fotos | No Android 6.0 a 10, a permissão foi retirada nas “Configurações” do dispositivo. Veja o §6 |
 | Parado pelo temporizador. As fotos voltarão na hora de início | É o intervalo de parada do temporizador e a tela está preta. Aparece junto com o menu apenas quando você toca na tela (“Temporizador” abaixo) |
@@ -402,20 +402,20 @@ O quadro no canto superior direito mostra itens como estes.
 
 | O que aconteceu | O que fazer |
 |---|---|
-| Aparece “Nenhuma foto ou vídeo encontrado. Escolha os locais novamente” | Verifique se as pastas marcadas contêm fotos e vídeos num formato que possa ser exibido (§1). Marque as pastas que os contêm |
-| “Não encontrado” depois de atualizar o dispositivo para o Android 11 | A forma de escolher pastas até o Android 10 deixa de funcionar a partir do 11. Toque em “Alterar locais das fotos”, adicione de novo as pastas com “Adicionar pasta” e toque em “Usar estas”. As pastas escolhidas até o Android 10 desaparecem então da lista |
+| Aparece “Nenhuma foto ou vídeo encontrado. Escolha as pastas novamente” | Verifique se as pastas marcadas contêm fotos e vídeos num formato que possa ser exibido (§1). Marque as pastas que os contêm |
+| Aparece “Nenhuma foto ou vídeo encontrado” depois de atualizar o dispositivo para o Android 11 | A forma de escolher pastas até o Android 10 deixa de funcionar a partir do 11. Toque em “Escolher pastas de fotos e vídeos”, adicione de novo as pastas com “Adicionar pasta” e toque em “Usar estas”. As pastas escolhidas até o Android 10 desaparecem então da lista |
 | Na tela de configurações ou na apresentação aparece “Não é possível abrir as pastas porque falta a permissão para ler fotos” (Android 6.0 a 10) | A permissão “Armazenamento” deste app foi retirada nas “Configurações” do dispositivo. Permita de novo como na linha seguinte |
-| Aparece “Não é possível abrir as pastas porque falta a permissão para ler fotos” ou “Sem permissão para ler fotos, as pastas deste dispositivo não podem ser lidas. Ainda assim, é possível adicionar pastas compartilhadas de um NAS” (Android 6.0 a 10) | Toque de novo em “Escolher locais das fotos” e depois em “Permitir”. Se tiver escolhido “Não perguntar novamente”, permita “Armazenamento” em “Configurações” → “Apps” → “ReusePhotoFrame” → “Permissões” |
+| Aparece “Não é possível abrir as pastas porque falta a permissão para ler fotos” ou “Sem permissão para ler fotos, as pastas deste dispositivo não podem ser lidas. Ainda assim, é possível adicionar pastas compartilhadas de um NAS” (Android 6.0 a 10) | Toque de novo em “Escolher pastas de fotos e vídeos” e depois em “Permitir”. Se tiver escolhido “Não perguntar novamente”, permita “Armazenamento” em “Configurações” → “Apps” → “ReusePhotoFrame” → “Permissões” |
 | A árvore mostra “O armazenamento do dispositivo não foi encontrado” (Android 4.3 a 10) | O armazenamento do dispositivo não pode ser lido. Se o dispositivo estiver conectado a um computador como “armazenamento USB”, desconecte. Reinicie o dispositivo |
 | O cartão SD não aparece (Android 4.3 a 10) | Em alguns modelos, o local do cartão SD não é encontrado. Por enquanto não pode ser escolhido; informe o nome do modelo ao desenvolvedor |
 | Ao tocar no nome de uma pasta, só desaparece o “＋” e nada aparece | Essa pasta não tem mais pastas dentro (ou as regras do dispositivo não permitem olhar dentro). Se tiver fotos, basta marcar essa pasta |
 | Depois de escolher Por data de captura, “Lendo fotos…” fica muito tempo | Cada foto é aberta para ler a data de captura. Com muitas fotos, demora em dispositivos antigos. Aguarde, ou escolha a ordem Aleatória ou Por nome na tela de configurações |
 | A contagem demora muito | Com muitas fotos, demora em dispositivos antigos. Desmarcar as pastas que não são exibidas acelera (as pastas desmarcadas não são lidas) |
 | Não é possível tocar em “Iniciar apresentação” | Aguarde o fim da contagem das fotos. Se mesmo depois continuar sem poder tocar, não há fotos nem vídeos nos locais |
-| A apresentação mostra “Não há fotos nem vídeos para exibir. Toque na tela e escolha os locais novamente em “Configurações”” | As fotos e os vídeos foram excluídos, o cartão SD foi retirado, ou nenhum pode ser lido ou reproduzido. Toque na tela, escolha “Configurações” no menu e verifique o número de fotos |
+| A apresentação mostra “Não há fotos nem vídeos para exibir. Toque na tela e escolha as pastas novamente em “Configurações”” | As fotos e os vídeos foram excluídos, o cartão SD foi retirado, ou nenhum pode ser lido ou reproduzido. Toque na tela, escolha “Configurações” no menu e verifique o número de fotos |
 | A tela de configurações mostra “Não é possível contar porque o NAS não está acessível. Verifique a alimentação do NAS e o Wi-Fi” | As fotos e os vídeos estão apenas num NAS e não é possível acessá-lo. Verifique a alimentação do NAS e o Wi-Fi e abra de novo a tela de configurações para contar (não é preciso escolher os locais novamente) |
 | Aparece “(inacessível)” depois do nome do NAS | O NAS está desligado, o dispositivo não está no Wi-Fi de casa ou a senha do NAS foi alterada. Verifique a alimentação e o Wi-Fi e toque no nome (para lê-lo de novo). Se tiver alterado a senha, toque no nome sem soltar e escolha “Alterar nome de usuário e senha” |
-| A apresentação mostra “Não é possível acessar o NAS. Verifique a alimentação do NAS e o Wi-Fi. As fotos aparecerão assim que ele estiver acessível” | O NAS está desligado ou em repouso, ou o dispositivo não está no Wi-Fi de casa. Quando a alimentação e o Wi-Fi estiverem bem, começa em menos de um minuto. **Se aparecer mesmo com a alimentação e o Wi-Fi bem**, uma pasta dos locais no NAS foi renomeada ou excluída, ou a senha do NAS foi alterada. Toque na tela, escolha “Configurações” e escolha os locais novamente na tela da árvore (para a senha, toque no nome do NAS sem soltar e escolha “Alterar nome de usuário e senha”; para uma pasta, toque em “Remover” no NAS e adicione-o de novo) |
+| A apresentação mostra “Não é possível acessar o NAS. Verifique a alimentação do NAS e o Wi-Fi. As fotos aparecerão assim que ele estiver acessível” | O NAS está desligado ou em repouso, ou o dispositivo não está no Wi-Fi de casa. Quando a alimentação e o Wi-Fi estiverem bem, começa em menos de um minuto. **Se aparecer mesmo com a alimentação e o Wi-Fi bem**, uma pasta dos locais no NAS foi renomeada ou excluída, ou a senha do NAS foi alterada. Toque na tela, escolha “Configurações” e escolha novamente as pastas de fotos e vídeos na tela da árvore (para a senha, toque no nome do NAS sem soltar e escolha “Alterar nome de usuário e senha”; para uma pasta, toque em “Remover” no NAS e adicione-o de novo) |
 | As fotos do NAS deixam de aparecer na apresentação (só aparecem as do dispositivo) | Não é possível acessar o NAS (como na linha anterior). Assim que estiver acessível, as fotos dele são exibidas a partir da volta seguinte |
 | A tela fica preta por cerca de 20 segundos num vídeo do NAS e depois passa ao próximo | A leitura do NAS está lenta demais e a reprodução não começa. Em dispositivos antigos por Wi-Fi, vídeos grandes (4K, etc.) podem não ser lidos a tempo. Reduza-os (mp4 H.264 em Full HD ou menos) ou retire-os dos locais. Se os vídeos do dispositivo são reproduzidos mas os do NAS não, verifique também se o NAS está acessível (linhas anteriores) |
 | Algumas fotos não são exibidas | As fotos danificadas e as de outros formatos (§1) são puladas. Verifique se abrem num computador |

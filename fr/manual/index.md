@@ -27,7 +27,7 @@ Il s’adresse au propriétaire de l’appareil (la personne qui choisit où se 
 1. [Appareils compatibles](#1-appareils-compatibles)
 2. [Installer l’appli](#2-installer-lappli)
 3. [Ouvrir l’appli et l’écran des paramètres](#3-ouvrir-lappli-et-lécran-des-paramètres)
-4. [Choisir les emplacements des photos](#4-choisir-les-emplacements-des-photos)
+4. [Choisir les dossiers de photos et vidéos](#4-choisir-les-dossiers-de-photos-et-vidéos)
 5. [Diaporama](#5-diaporama)
 6. [Dépannage](#6-dépannage)
 7. [Photos et informations personnelles](#7-photos-et-informations-personnelles)
@@ -66,7 +66,7 @@ Installez l’appli depuis le Google Play Store.
 ## 3. Ouvrir l’appli et l’écran des paramètres
 {: id="3-ouvrir-lappli-et-lécran-des-paramètres"}
 
-- **À la première ouverture de l’appli** (tant qu’aucun emplacement de photos n’est choisi), l’**écran des paramètres** s’ouvre. Choisissez les emplacements et touchez « Lancer le diaporama »
+- **À la première ouverture de l’appli** (tant qu’aucun emplacement de photos n’est choisi), l’**écran des paramètres** s’ouvre. Choisissez les dossiers de photos et vidéos et touchez « Lancer le diaporama »
 - **À partir de la deuxième fois, le diaporama démarre dès l’ouverture de l’appli** (§5). Pour aller à l’écran des paramètres, touchez l’écran du diaporama et choisissez « **Paramètres** » dans le menu qui apparaît
 
 L’écran des paramètres ressemble à ceci (une fois les emplacements des photos choisis).
@@ -80,11 +80,11 @@ L’écran des paramètres ressemble à ceci (une fois les emplacements des phot
 
 | Affichage | Signification |
 |---|---|
-| Aucun emplacement de photos n’a encore été choisi | L’appli est ouverte pour la première fois. Touchez « Choisir les emplacements des photos » (§4) |
+| Aucun dossier de photos ou de vidéos n’a encore été choisi | L’appli est ouverte pour la première fois. Touchez « Choisir les dossiers de photos et vidéos » (§4) |
 | Dossiers du diaporama : N | Le nombre de dossiers cochés au §4. En dessous, les noms des 3 premiers (les autres sous la forme « N de plus »). Les dossiers situés sous un dossier coché ne sont pas comptés ici |
 | Comptage des photos et vidéos… | L’appli lit les dossiers. Sur les anciens appareils avec beaucoup de photos, cela prend un peu de temps |
 | Photos : N · Vidéos : N | Le nombre de photos et de vidéos du diaporama (y compris celles des dossiers situés sous les dossiers cochés) |
-| Aucune photo ni vidéo trouvée. Veuillez choisir à nouveau les emplacements | Les dossiers cochés ne contiennent aucune photo ni vidéo affichable. Voir §6 |
+| Aucune photo ni vidéo trouvée. Veuillez choisir à nouveau les dossiers | Les dossiers cochés ne contiennent aucune photo ni vidéo affichable. Voir §6 |
 | « Ordre : Aléatoire » | L’ordre d’affichage des photos et vidéos. Touchez-le pour ouvrir la liste « Ordre » et choisissez-en un (tableau ci-dessous) |
 | « Durée d’affichage : 10 s » | La durée d’affichage de chaque photo. Touchez-la pour ouvrir la liste « Durée d’affichage » et choisissez 5 s, 10 s, 30 s, 1 min, 5 min ou 10 min. Par défaut : 10 s. Les vidéos sont toujours lues jusqu’au bout, quelle que soit la durée d’affichage (§5) |
 | « Transition : Fondu » | La façon dont une photo laisse place à la suivante. Touchez-la pour ouvrir la liste « Transition des photos » et choisissez-en une (tableau ci-dessous). Par défaut : Fondu |
@@ -120,16 +120,16 @@ Choisissez la transition des photos parmi ces 6. Par défaut : Fondu.
 - L’écran ne s’éteint pas tant que cet écran est ouvert (pour que l’appareil puisse rester en place comme cadre photo)
 - Les emplacements, l’ordre, la durée d’affichage, la transition, la minuterie et l’agenda choisis sont conservés après la fermeture de l’appli
 
-## 4. Choisir les emplacements des photos
-{: id="4-choisir-les-emplacements-des-photos"}
+## 4. Choisir les dossiers de photos et vidéos
+{: id="4-choisir-les-dossiers-de-photos-et-vidéos"}
 
-Touchez « **Choisir les emplacements des photos** » dans l’écran des paramètres (« **Modifier les emplacements des photos** » à partir de la deuxième fois) pour ouvrir l’**écran de l’arborescence des dossiers**.
+Touchez « **Choisir les dossiers de photos et vidéos** » dans l’écran des paramètres pour ouvrir l’**écran de l’arborescence des dossiers**.
 Comme dans l’écran où l’on choisit les fonctions à installer lors de l’installation d’un logiciel sur un ordinateur, **cochez les dossiers à afficher dans le diaporama. Vous pouvez en choisir autant que vous voulez.**
 
 En haut de l’écran, on lit « Cochez les dossiers à afficher dans le diaporama. Les dossiers situés sous un dossier coché sont aussi affichés (y compris ceux créés plus tard). Touchez un nom pour l’ouvrir ».
 
 ```
-  Choisir les emplacements des photos
+  Choisir les dossiers de photos et vidéos
   ──────────────────────────
   − [▪] Stockage de l’appareil
       ＋ [ ] Alarms
@@ -291,7 +291,7 @@ Messages affichés.
 | Affichage | Signification |
 |---|---|
 | Lecture des photos… | Le diaporama vient de démarrer et les emplacements sont en cours de lecture. Sur les anciens appareils avec beaucoup de photos, cela prend un peu de temps |
-| Aucune photo ni vidéo à afficher. Touchez l’écran et choisissez à nouveau les emplacements depuis « Paramètres » | Les emplacements ne contiennent ni photos ni vidéos, ou aucune ne peut être lue. L’appli les relit chaque minute : si les photos reviennent (par exemple après avoir réinséré la carte SD), le diaporama démarre de lui-même. Voir §6 |
+| Aucune photo ni vidéo à afficher. Touchez l’écran et choisissez à nouveau les dossiers depuis « Paramètres » | Les emplacements ne contiennent ni photos ni vidéos, ou aucune ne peut être lue. L’appli les relit chaque minute : si les photos reviennent (par exemple après avoir réinséré la carte SD), le diaporama démarre de lui-même. Voir §6 |
 | Le NAS est injoignable. Veuillez vérifier l’alimentation du NAS et le Wi-Fi. Les photos apparaîtront dès qu’il sera joignable | Les dossiers de l’appareil ne contiennent aucune photo ni vidéo affichable, et les emplacements du NAS ne peuvent pas être lus non plus (NAS injoignable, dossier du NAS renommé ou supprimé, ou mot de passe du NAS modifié). L’appli se reconnecte chaque minute. Voir §6 |
 | Impossible d’ouvrir les dossiers, car l’autorisation de lire les photos manque | Sous Android 6.0 à 10, l’autorisation a été retirée dans les « Paramètres » de l’appareil. Voir §6 |
 | Arrêté par la minuterie. Les photos reviendront à l’heure de début | C’est la plage d’arrêt de la minuterie, et l’écran est noir. Affiché avec le menu uniquement quand vous touchez l’écran (« Minuterie » ci-dessous) |
@@ -402,20 +402,20 @@ Le cadre en haut à droite affiche des éléments comme ceux-ci.
 
 | Ce qui s’est passé | Que faire |
 |---|---|
-| « Aucune photo ni vidéo trouvée. Veuillez choisir à nouveau les emplacements » s’affiche | Vérifiez que les dossiers cochés contiennent des photos et vidéos dans un format affichable (§1). Cochez les dossiers qui en contiennent |
-| « Introuvable » après la mise à jour de l’appareil vers Android 11 | La façon de choisir les dossiers jusqu’à Android 10 ne fonctionne plus à partir de la 11. Touchez « Modifier les emplacements des photos », ajoutez de nouveau les dossiers avec « Ajouter un dossier » et touchez « Valider ». Les dossiers choisis jusqu’à Android 10 disparaissent alors de la liste |
+| « Aucune photo ni vidéo trouvée. Veuillez choisir à nouveau les dossiers » s’affiche | Vérifiez que les dossiers cochés contiennent des photos et vidéos dans un format affichable (§1). Cochez les dossiers qui en contiennent |
+| « Aucune photo ni vidéo trouvée » s’affiche après la mise à jour de l’appareil vers Android 11 | La façon de choisir les dossiers jusqu’à Android 10 ne fonctionne plus à partir de la 11. Touchez « Choisir les dossiers de photos et vidéos », ajoutez de nouveau les dossiers avec « Ajouter un dossier » et touchez « Valider ». Les dossiers choisis jusqu’à Android 10 disparaissent alors de la liste |
 | « Impossible d’ouvrir les dossiers, car l’autorisation de lire les photos manque » s’affiche dans l’écran des paramètres ou le diaporama (Android 6.0 à 10) | L’autorisation « Stockage » de cette appli a été retirée dans les « Paramètres » de l’appareil. Autorisez-la de nouveau comme à la ligne suivante |
-| « Impossible d’ouvrir les dossiers, car l’autorisation de lire les photos manque » ou « Sans autorisation de lire les photos, les dossiers de cet appareil ne peuvent pas être lus. Vous pouvez quand même ajouter des dossiers partagés d’un NAS » s’affiche (Android 6.0 à 10) | Touchez de nouveau « Choisir les emplacements des photos » puis « Autoriser ». Si vous aviez choisi « Ne plus demander », autorisez « Stockage » dans « Paramètres » → « Applications » → « ReusePhotoFrame » → « Autorisations » |
+| « Impossible d’ouvrir les dossiers, car l’autorisation de lire les photos manque » ou « Sans autorisation de lire les photos, les dossiers de cet appareil ne peuvent pas être lus. Vous pouvez quand même ajouter des dossiers partagés d’un NAS » s’affiche (Android 6.0 à 10) | Touchez de nouveau « Choisir les dossiers de photos et vidéos » puis « Autoriser ». Si vous aviez choisi « Ne plus demander », autorisez « Stockage » dans « Paramètres » → « Applications » → « ReusePhotoFrame » → « Autorisations » |
 | L’arborescence affiche « Stockage de l’appareil introuvable » (Android 4.3 à 10) | Le stockage de l’appareil ne peut pas être lu. Si l’appareil est connecté à un ordinateur en « stockage USB », déconnectez-le. Redémarrez l’appareil |
 | La carte SD n’apparaît pas (Android 4.3 à 10) | Sur certains modèles, l’emplacement de la carte SD est introuvable. Elle ne peut pas être choisie pour l’instant ; indiquez le nom du modèle au développeur |
 | Toucher un nom de dossier fait seulement disparaître « ＋ » et rien n’apparaît | Ce dossier ne contient plus de dossiers (ou les règles de l’appareil ne permettent pas d’y regarder). S’il contient des photos, cochez simplement ce dossier |
 | Après avoir choisi Par date de prise de vue, « Lecture des photos… » reste affiché longtemps | Chaque photo est ouverte pour lire sa date de prise de vue. Avec beaucoup de photos, cela prend du temps sur les anciens appareils. Patientez, ou choisissez l’ordre Aléatoire ou Par nom dans l’écran des paramètres |
 | Le comptage est long | Avec beaucoup de photos, il est long sur les anciens appareils. Décocher les dossiers non affichés accélère (les dossiers non cochés ne sont pas lus) |
 | « Lancer le diaporama » ne peut pas être touché | Attendez la fin du comptage des photos. Si c’est toujours impossible ensuite, les emplacements ne contiennent ni photos ni vidéos |
-| Le diaporama affiche « Aucune photo ni vidéo à afficher. Touchez l’écran et choisissez à nouveau les emplacements depuis « Paramètres » » | Les photos et vidéos ont été supprimées, la carte SD a été retirée, ou aucune ne peut être lue. Touchez l’écran, choisissez « Paramètres » dans le menu et vérifiez le nombre de photos |
+| Le diaporama affiche « Aucune photo ni vidéo à afficher. Touchez l’écran et choisissez à nouveau les dossiers depuis « Paramètres » » | Les photos et vidéos ont été supprimées, la carte SD a été retirée, ou aucune ne peut être lue. Touchez l’écran, choisissez « Paramètres » dans le menu et vérifiez le nombre de photos |
 | L’écran des paramètres affiche « Comptage impossible, car le NAS est injoignable. Veuillez vérifier l’alimentation du NAS et le Wi-Fi » | Les photos et vidéos ne sont que sur un NAS, et le NAS est injoignable. Vérifiez l’alimentation du NAS et le Wi-Fi, puis rouvrez l’écran des paramètres pour compter (inutile de choisir à nouveau les emplacements) |
 | « (injoignable) » s’affiche après le nom du NAS | Le NAS est éteint, l’appareil n’est pas sur le Wi-Fi de la maison, ou le mot de passe du NAS a été changé. Vérifiez l’alimentation et le Wi-Fi et touchez le nom (pour relire). Si vous avez changé le mot de passe, appuyez longuement sur le nom et choisissez « Modifier le nom d’utilisateur et le mot de passe » |
-| Le diaporama affiche « Le NAS est injoignable. Veuillez vérifier l’alimentation du NAS et le Wi-Fi. Les photos apparaîtront dès qu’il sera joignable » | Le NAS est éteint ou en veille, ou l’appareil n’est pas sur le Wi-Fi de la maison. Une fois l’alimentation et le Wi-Fi rétablis, il démarre en moins d’une minute. **S’il s’affiche alors que l’alimentation et le Wi-Fi vont bien**, un dossier d’emplacement sur le NAS a été renommé ou supprimé, ou le mot de passe du NAS a été changé. Touchez l’écran, choisissez « Paramètres » et choisissez à nouveau les emplacements dans l’arborescence (pour le mot de passe, appuyez longuement sur le nom du NAS et choisissez « Modifier le nom d’utilisateur et le mot de passe » ; pour un dossier, touchez « Retirer » sur le NAS, puis ajoutez-le de nouveau) |
+| Le diaporama affiche « Le NAS est injoignable. Veuillez vérifier l’alimentation du NAS et le Wi-Fi. Les photos apparaîtront dès qu’il sera joignable » | Le NAS est éteint ou en veille, ou l’appareil n’est pas sur le Wi-Fi de la maison. Une fois l’alimentation et le Wi-Fi rétablis, il démarre en moins d’une minute. **S’il s’affiche alors que l’alimentation et le Wi-Fi vont bien**, un dossier d’emplacement sur le NAS a été renommé ou supprimé, ou le mot de passe du NAS a été changé. Touchez l’écran, choisissez « Paramètres » et choisissez à nouveau les dossiers de photos et vidéos dans l’arborescence (pour le mot de passe, appuyez longuement sur le nom du NAS et choisissez « Modifier le nom d’utilisateur et le mot de passe » ; pour un dossier, touchez « Retirer » sur le NAS, puis ajoutez-le de nouveau) |
 | Les photos du NAS n’apparaissent plus dans le diaporama (seules celles de l’appareil) | Le NAS est injoignable (comme à la ligne précédente). Dès qu’il est joignable, ses photos s’affichent à partir du tour suivant |
 | L’écran devient noir environ 20 secondes sur une vidéo du NAS, puis passe à la suite | La lecture depuis le NAS est trop lente et la vidéo ne démarre pas. Sur d’anciens appareils en Wi-Fi, les grosses vidéos (4K, etc.) peuvent ne pas être lues à temps. Réduisez-les (mp4 H.264 en Full HD ou moins), ou retirez-les des emplacements. Si les vidéos de l’appareil sont lues mais pas celles du NAS, vérifiez aussi que le NAS est joignable (lignes précédentes) |
 | Certaines photos ne s’affichent pas | Les photos abîmées et celles dans d’autres formats (§1) sont ignorées. Vérifiez qu’elles s’ouvrent sur un ordinateur |

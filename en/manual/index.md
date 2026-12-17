@@ -27,7 +27,7 @@ It is written for the owner of the device (the person who decides where the phot
 1. [Supported devices](#1-supported-devices)
 2. [Installing the app](#2-installing-the-app)
 3. [Opening the app and the settings screen](#3-opening-the-app-and-the-settings-screen)
-4. [Choosing the photo locations](#4-choosing-the-photo-locations)
+4. [Choosing the photo and video folders](#4-choosing-the-photo-and-video-folders)
 5. [Slideshow](#5-slideshow)
 6. [Troubleshooting](#6-troubleshooting)
 7. [Photos and personal information](#7-photos-and-personal-information)
@@ -66,7 +66,7 @@ Install the app from the Google Play Store.
 ## 3. Opening the app and the settings screen
 {: id="3-opening-the-app-and-the-settings-screen"}
 
-- **The first time you open the app** (when no photo location has been chosen yet), the **settings screen** opens. Choose the locations and tap "Start slideshow"
+- **The first time you open the app** (when no photo location has been chosen yet), the **settings screen** opens. Choose the photo and video folders and tap "Start slideshow"
 - **From the second time on, the slideshow starts as soon as you open the app** (§5). To get to the settings screen, tap the slideshow screen and choose "**Settings**" in the menu that appears
 
 The settings screen looks like this (after the photo locations have been chosen).
@@ -80,11 +80,11 @@ The settings screen looks like this (after the photo locations have been chosen)
 
 | What is shown | Meaning |
 |---|---|
-| No photo location has been chosen yet | The app has been opened for the first time. Tap "Choose photo locations" (§4) |
+| No photo or video folder has been chosen yet | The app has been opened for the first time. Tap "Choose photo and video folders" (§4) |
 | Folders in the slideshow: N | The number of folders you checked in §4. Below it, the names of the first 3 are shown (the rest as "+N"). Folders under a checked folder are not counted here |
 | Counting photos and videos… | The app is reading the folders. On older devices with many photos, this takes a little while |
 | Photos: N · Videos: N | The number of photos and videos to show in the slideshow (including those in the folders under the checked folders) |
-| No photos or videos were found. Please choose the locations again | The checked folders contain no photos or videos that can be shown. See §6 |
+| No photos or videos were found. Please choose the folders again | The checked folders contain no photos or videos that can be shown. See §6 |
 | "Order: Shuffle" | The order in which photos and videos are shown. Tap it to open the "Order" list and choose one (table below) |
 | "Display interval: 10 sec" | How long each photo stays on screen. Tap it to open the "Display interval" list and choose 5 sec, 10 sec, 30 sec, 1 min, 5 min or 10 min. The default is 10 sec. Videos always play to the end, regardless of the display interval (§5) |
 | "Transition: Fade" | How one photo changes to the next. Tap it to open the "Photo transition" list and choose one (table below). The default is Fade |
@@ -120,16 +120,16 @@ Choose the photo transition from these 6. The default is Fade.
 - The screen does not turn off while this screen is open (so that the device can stay as a photo frame)
 - The chosen locations, order, display interval, transition, timer and events are kept after the app is closed
 
-## 4. Choosing the photo locations
-{: id="4-choosing-the-photo-locations"}
+## 4. Choosing the photo and video folders
+{: id="4-choosing-the-photo-and-video-folders"}
 
-Tap "**Choose photo locations**" on the settings screen ("**Change photo locations**" from the second time on) to open the **folder tree screen**.
+Tap "**Choose photo and video folders**" on the settings screen to open the **folder tree screen**.
 Just like the screen for choosing which features to install when you install software on a computer, **check the folders to show in the slideshow. You can choose as many as you like.**
 
 At the top of the screen it says "Check the folders to show in the slideshow. The folders under a checked folder are shown too (including ones created later). Tap a name to open it".
 
 ```
-  Choose photo locations
+  Choose photo and video folders
   ──────────────────────────
   − [▪] Device storage
       ＋ [ ] Alarms
@@ -291,7 +291,7 @@ Messages shown.
 | What is shown | Meaning |
 |---|---|
 | Reading photos… | The slideshow has just started and the locations are being read. On older devices with many photos, this takes a little while |
-| There are no photos or videos to show. Tap the screen and choose the locations again from "Settings" | There are no photos or videos in the locations, or none can be read (played). The app reads them again every minute, so if the photos come back (for example, after reinserting the SD card), the slideshow starts by itself. See §6 |
+| There are no photos or videos to show. Tap the screen and choose the folders again from "Settings" | There are no photos or videos in the locations, or none can be read (played). The app reads them again every minute, so if the photos come back (for example, after reinserting the SD card), the slideshow starts by itself. See §6 |
 | Cannot reach the NAS. Please check the NAS power and Wi-Fi. The photos will appear once it is reachable | There are no photos or videos to show in device folders, and the NAS locations cannot be read either (the NAS cannot be reached, a folder on the NAS was renamed or deleted, or the NAS password was changed). The app reconnects every minute. See §6 |
 | Cannot open folders because there is no permission to read photos | On Android 6.0 to 10, the permission was revoked in the device's "Settings". See §6 |
 | Stopped by the timer. The photos will come back at the start time | It is the timer's stop time, and the screen is black. Shown with the menu only when you tap the screen ("Timer" below) |
@@ -402,20 +402,20 @@ The box at the top right shows items like these.
 
 | What happened | What to do |
 |---|---|
-| "No photos or videos were found. Please choose the locations again" is shown | Check that the checked folders contain photos and videos in a format that can be shown (§1). Check the folders that do contain them |
-| "Not found" after updating the device to Android 11 | The way of choosing folders up to Android 10 no longer works from 11. Tap "Change photo locations", add the folders again with "Add folder", and tap "Use these". The folders chosen up to Android 10 disappear from the list at this point |
+| "No photos or videos were found. Please choose the folders again" is shown | Check that the checked folders contain photos and videos in a format that can be shown (§1). Check the folders that do contain them |
+| "No photos or videos were found" is shown after updating the device to Android 11 | The way of choosing folders up to Android 10 no longer works from 11. Tap "Choose photo and video folders", add the folders again with "Add folder", and tap "Use these". The folders chosen up to Android 10 disappear from the list at this point |
 | "Cannot open folders because there is no permission to read photos" is shown on the settings screen or the slideshow (Android 6.0 to 10) | The "Storage" permission for this app was revoked in the device's "Settings". Allow it again as in the next row |
-| "Cannot open folders because there is no permission to read photos" or "There is no permission to read photos, so the folders on this device cannot be read. You can still add NAS shared folders" is shown (Android 6.0 to 10) | Tap "Choose photo locations" again and tap "Allow". If you had chosen "Don't ask again", allow "Storage" in the device's "Settings" → "Apps" → "ReusePhotoFrame" → "Permissions" |
+| "Cannot open folders because there is no permission to read photos" or "There is no permission to read photos, so the folders on this device cannot be read. You can still add NAS shared folders" is shown (Android 6.0 to 10) | Tap "Choose photo and video folders" again and tap "Allow". If you had chosen "Don't ask again", allow "Storage" in the device's "Settings" → "Apps" → "ReusePhotoFrame" → "Permissions" |
 | The tree shows "Device storage was not found" (Android 4.3 to 10) | The device storage cannot be read. If the device is connected to a computer as "USB storage", disconnect it. Restart the device |
 | The SD card does not appear (Android 4.3 to 10) | On some models the location of the SD card cannot be found. It cannot be chosen for now; please tell the developer the model name |
 | Tapping a folder name only makes "＋" disappear and nothing appears | There are no more folders inside that folder (or the device's rules do not allow looking inside). If it has photos, just check that folder |
 | After choosing By date taken, it stays on "Reading photos…" for a long time | Each photo is opened to read the date it was taken. With many photos, this takes time on older devices. Wait, or choose Shuffle or By name as the order on the settings screen |
 | Counting takes a long time | With many photos, it takes time on older devices. Unchecking folders you don't show makes it faster (unchecked folders are not read) |
 | "Start slideshow" cannot be tapped | Wait until the photos have been counted. If it still cannot be tapped after counting, there are no photos or videos in the locations |
-| The slideshow shows "There are no photos or videos to show. Tap the screen and choose the locations again from "Settings"" | The photos and videos were deleted, the SD card was removed, or none of them can be read or played. Tap the screen, choose "Settings" in the menu, and check the number of photos |
+| The slideshow shows "There are no photos or videos to show. Tap the screen and choose the folders again from "Settings"" | The photos and videos were deleted, the SD card was removed, or none of them can be read or played. Tap the screen, choose "Settings" in the menu, and check the number of photos |
 | The settings screen shows "Cannot count because the NAS is not reachable. Please check the NAS power and Wi-Fi" | The photos and videos are only on a NAS, and the NAS cannot be reached. Check the NAS power and Wi-Fi, and reopen the settings screen to count (no need to choose the locations again) |
 | "(not reachable)" is shown after the NAS name | The NAS is off, the device is not on the home Wi-Fi, or the NAS password was changed. Check the power and Wi-Fi and tap the name (to read it again). If you changed the password, long-press the name and choose "Change user name and password" |
-| The slideshow shows "Cannot reach the NAS. Please check the NAS power and Wi-Fi. The photos will appear once it is reachable" | The NAS is off or asleep, or the device is not on the home Wi-Fi. Once the power and Wi-Fi are fine, it starts within a minute. **If it is shown even though the power and Wi-Fi are fine**, a location folder on the NAS was renamed or deleted, or the NAS password was changed. Tap the screen, choose "Settings", and choose the locations again on the tree screen (for the password, long-press the NAS name and choose "Change user name and password"; for a folder, "Remove" the NAS and add it again) |
+| The slideshow shows "Cannot reach the NAS. Please check the NAS power and Wi-Fi. The photos will appear once it is reachable" | The NAS is off or asleep, or the device is not on the home Wi-Fi. Once the power and Wi-Fi are fine, it starts within a minute. **If it is shown even though the power and Wi-Fi are fine**, a location folder on the NAS was renamed or deleted, or the NAS password was changed. Tap the screen, choose "Settings", and choose the photo and video folders again on the tree screen (for the password, long-press the NAS name and choose "Change user name and password"; for a folder, "Remove" the NAS and add it again) |
 | NAS photos no longer appear in the slideshow (only the device's photos do) | The NAS cannot be reached (same as the row above). Once it can be reached, its photos are shown from the next round |
 | The screen goes black for about 20 seconds at a NAS video, then moves on | Reading from the NAS is too slow and playback does not start. On older devices over Wi-Fi, large videos (4K, etc.) may not be read in time. Make them smaller (an H.264 mp4 at Full HD or less), or remove them from the locations. If device videos play but NAS videos don't, also check that the NAS can be reached (rows above) |
 | Some photos are not shown | Broken photos and photos in other formats (§1) are skipped. Check that they open on a computer |
