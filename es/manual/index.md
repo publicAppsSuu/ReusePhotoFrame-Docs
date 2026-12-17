@@ -27,7 +27,7 @@ Está escrito para el propietario del dispositivo (la persona que decide dónde 
 1. [Dispositivos compatibles](#1-dispositivos-compatibles)
 2. [Instalar la aplicación](#2-instalar-la-aplicación)
 3. [Al abrir la aplicación y la pantalla de ajustes](#3-al-abrir-la-aplicación-y-la-pantalla-de-ajustes)
-4. [Elegir las ubicaciones de fotos](#4-elegir-las-ubicaciones-de-fotos)
+4. [Elegir las carpetas de fotos y vídeos](#4-elegir-las-carpetas-de-fotos-y-vídeos)
 5. [Presentación](#5-presentación)
 6. [Solución de problemas](#6-solución-de-problemas)
 7. [Fotos e información personal](#7-fotos-e-información-personal)
@@ -66,7 +66,7 @@ Instale la aplicación desde Google Play Store.
 ## 3. Al abrir la aplicación y la pantalla de ajustes
 {: id="3-al-abrir-la-aplicación-y-la-pantalla-de-ajustes"}
 
-- **La primera vez que abre la aplicación** (cuando aún no se ha elegido ninguna ubicación de fotos), se abre la **pantalla de ajustes**. Elija las ubicaciones y toque «Iniciar presentación»
+- **La primera vez que abre la aplicación** (cuando aún no se ha elegido ninguna ubicación de fotos), se abre la **pantalla de ajustes**. Elija las carpetas de fotos y vídeos y toque «Iniciar presentación»
 - **Desde la segunda vez, la presentación empieza en cuanto abre la aplicación** (§5). Para ir a la pantalla de ajustes, toque la pantalla de la presentación y elija «**Ajustes**» en el menú que aparece
 
 La pantalla de ajustes es así (después de elegir las ubicaciones de fotos).
@@ -80,11 +80,11 @@ La pantalla de ajustes es así (después de elegir las ubicaciones de fotos).
 
 | Lo que se muestra | Significado |
 |---|---|
-| Todavía no se ha elegido ninguna ubicación de fotos | La aplicación se abre por primera vez. Toque «Elegir ubicaciones de fotos» (§4) |
+| Todavía no se ha elegido ninguna carpeta de fotos o vídeos | La aplicación se abre por primera vez. Toque «Elegir carpetas de fotos y vídeos» (§4) |
 | Carpetas en la presentación: N | El número de carpetas que marcó en el §4. Debajo aparecen los nombres de las 3 primeras (el resto como «N más»). Las carpetas que hay debajo de una carpeta marcada no se cuentan aquí |
 | Contando fotos y vídeos… | La aplicación está leyendo las carpetas. En dispositivos antiguos con muchas fotos tarda un poco |
 | Fotos: N · Vídeos: N | El número de fotos y vídeos de la presentación (incluidos los de las carpetas que hay debajo de las carpetas marcadas) |
-| No se encontraron fotos ni vídeos. Vuelva a elegir las ubicaciones | Las carpetas marcadas no contienen fotos ni vídeos que se puedan mostrar. Vea el §6 |
+| No se encontraron fotos ni vídeos. Vuelva a elegir las carpetas | Las carpetas marcadas no contienen fotos ni vídeos que se puedan mostrar. Vea el §6 |
 | «Orden: Aleatorio» | El orden en que se muestran las fotos y vídeos. Tóquelo para abrir la lista «Orden» y elija uno (tabla de abajo) |
 | «Tiempo de visualización: 10 s» | Cuánto tiempo se muestra cada foto. Tóquelo para abrir la lista «Tiempo de visualización» y elija 5 s, 10 s, 30 s, 1 min, 5 min o 10 min. Por defecto, 10 s. Los vídeos siempre se reproducen hasta el final, sea cual sea el tiempo de visualización (§5) |
 | «Transición: Fundido» | Cómo cambia una foto a la siguiente. Tóquelo para abrir la lista «Transición de fotos» y elija una (tabla de abajo). Por defecto, Fundido |
@@ -120,16 +120,16 @@ Elija la transición de fotos entre estas 6. Por defecto, Fundido.
 - La pantalla no se apaga mientras esta pantalla está abierta (para que el dispositivo pueda quedarse como marco de fotos)
 - Las ubicaciones, el orden, el tiempo de visualización, la transición, el temporizador y los eventos elegidos se conservan al cerrar la aplicación
 
-## 4. Elegir las ubicaciones de fotos
-{: id="4-elegir-las-ubicaciones-de-fotos"}
+## 4. Elegir las carpetas de fotos y vídeos
+{: id="4-elegir-las-carpetas-de-fotos-y-vídeos"}
 
-Toque «**Elegir ubicaciones de fotos**» en la pantalla de ajustes («**Cambiar ubicaciones de fotos**» desde la segunda vez) para abrir la **pantalla del árbol de carpetas**.
+Toque «**Elegir carpetas de fotos y vídeos**» en la pantalla de ajustes para abrir la **pantalla del árbol de carpetas**.
 Igual que en la pantalla en la que se eligen las funciones que se instalan al instalar un programa en un ordenador, **marque las carpetas que se mostrarán en la presentación. Puede elegir tantas como quiera.**
 
 En la parte superior de la pantalla dice «Marque las carpetas que se mostrarán en la presentación. También se muestran las carpetas que hay debajo de una carpeta marcada (incluso las creadas más tarde). Toque un nombre para abrirlo».
 
 ```
-  Elegir ubicaciones de fotos
+  Elegir carpetas de fotos y vídeos
   ──────────────────────────
   − [▪] Almacenamiento del dispositivo
       ＋ [ ] Alarms
@@ -291,7 +291,7 @@ Mensajes que aparecen.
 | Lo que se muestra | Significado |
 |---|---|
 | Leyendo fotos… | La presentación acaba de empezar y se están leyendo las ubicaciones. En dispositivos antiguos con muchas fotos tarda un poco |
-| No hay fotos ni vídeos para mostrar. Toque la pantalla y vuelva a elegir las ubicaciones desde «Ajustes» | No hay fotos ni vídeos en las ubicaciones, o ninguno se puede leer (reproducir). La aplicación los vuelve a leer cada minuto, así que si las fotos vuelven (por ejemplo, al volver a insertar la tarjeta SD), la presentación empieza sola. Vea el §6 |
+| No hay fotos ni vídeos para mostrar. Toque la pantalla y vuelva a elegir las carpetas desde «Ajustes» | No hay fotos ni vídeos en las ubicaciones, o ninguno se puede leer (reproducir). La aplicación los vuelve a leer cada minuto, así que si las fotos vuelven (por ejemplo, al volver a insertar la tarjeta SD), la presentación empieza sola. Vea el §6 |
 | No se puede acceder al NAS. Compruebe la alimentación del NAS y el Wi-Fi. Las fotos aparecerán en cuanto esté accesible | No hay fotos ni vídeos que mostrar en las carpetas del dispositivo, y tampoco se pueden leer las ubicaciones del NAS (no se puede acceder al NAS, se cambió el nombre de una carpeta del NAS o se eliminó, o se cambió la contraseña del NAS). La aplicación se vuelve a conectar cada minuto. Vea el §6 |
 | No se pueden abrir las carpetas porque falta el permiso para leer fotos | En Android 6.0 a 10, se retiró el permiso en los «Ajustes» del dispositivo. Vea el §6 |
 | Detenido por el temporizador. Las fotos volverán a la hora de inicio | Es la franja de parada del temporizador y la pantalla está negra. Solo aparece junto con el menú al tocar la pantalla («Temporizador» más abajo) |
@@ -402,20 +402,20 @@ El recuadro de la parte superior derecha muestra elementos como estos.
 
 | Qué ha pasado | Qué hacer |
 |---|---|
-| Aparece «No se encontraron fotos ni vídeos. Vuelva a elegir las ubicaciones» | Compruebe que las carpetas marcadas contienen fotos y vídeos en un formato que se pueda mostrar (§1). Marque las carpetas que sí los contienen |
-| «No se encontró» tras actualizar el dispositivo a Android 11 | La forma de elegir carpetas hasta Android 10 deja de funcionar desde la 11. Toque «Cambiar ubicaciones de fotos», vuelva a añadir las carpetas con «Añadir carpeta» y toque «Usar estas». Las carpetas elegidas hasta Android 10 desaparecen entonces de la lista |
+| Aparece «No se encontraron fotos ni vídeos. Vuelva a elegir las carpetas» | Compruebe que las carpetas marcadas contienen fotos y vídeos en un formato que se pueda mostrar (§1). Marque las carpetas que sí los contienen |
+| Aparece «No se encontraron fotos ni vídeos» tras actualizar el dispositivo a Android 11 | La forma de elegir carpetas hasta Android 10 deja de funcionar desde la 11. Toque «Elegir carpetas de fotos y vídeos», vuelva a añadir las carpetas con «Añadir carpeta» y toque «Usar estas». Las carpetas elegidas hasta Android 10 desaparecen entonces de la lista |
 | En la pantalla de ajustes o en la presentación aparece «No se pueden abrir las carpetas porque falta el permiso para leer fotos» (Android 6.0 a 10) | Se retiró el permiso «Almacenamiento» de esta aplicación en los «Ajustes» del dispositivo. Vuelva a permitirlo como en la fila siguiente |
-| Aparece «No se pueden abrir las carpetas porque falta el permiso para leer fotos» o «Sin permiso para leer fotos, no se pueden leer las carpetas de este dispositivo. Aun así, puede añadir carpetas compartidas de un NAS» (Android 6.0 a 10) | Toque de nuevo «Elegir ubicaciones de fotos» y luego «Permitir». Si había elegido «No volver a preguntar», permita «Almacenamiento» en «Ajustes» → «Aplicaciones» → «ReusePhotoFrame» → «Permisos» |
+| Aparece «No se pueden abrir las carpetas porque falta el permiso para leer fotos» o «Sin permiso para leer fotos, no se pueden leer las carpetas de este dispositivo. Aun así, puede añadir carpetas compartidas de un NAS» (Android 6.0 a 10) | Toque de nuevo «Elegir carpetas de fotos y vídeos» y luego «Permitir». Si había elegido «No volver a preguntar», permita «Almacenamiento» en «Ajustes» → «Aplicaciones» → «ReusePhotoFrame» → «Permisos» |
 | El árbol muestra «No se encontró el almacenamiento del dispositivo» (Android 4.3 a 10) | No se puede leer el almacenamiento del dispositivo. Si el dispositivo está conectado a un ordenador como «almacenamiento USB», desconéctelo. Reinicie el dispositivo |
 | No aparece la tarjeta SD (Android 4.3 a 10) | En algunos modelos no se encuentra la ubicación de la tarjeta SD. Por ahora no se puede elegir; indique al desarrollador el nombre del modelo |
 | Al tocar el nombre de una carpeta solo desaparece «＋» y no aparece nada | Esa carpeta ya no tiene carpetas dentro (o las normas del dispositivo no permiten mirar dentro). Si tiene fotos, basta con marcar esa carpeta |
 | Tras elegir Por fecha de captura, se queda mucho tiempo en «Leyendo fotos…» | Se abre cada foto para leer su fecha de captura. Con muchas fotos tarda en dispositivos antiguos. Espere, o elija el orden Aleatorio o Por nombre en la pantalla de ajustes |
 | El recuento tarda mucho | Con muchas fotos tarda en dispositivos antiguos. Desmarcar las carpetas que no se muestran lo acelera (las carpetas sin marcar no se leen) |
 | No se puede tocar «Iniciar presentación» | Espere a que termine el recuento de fotos. Si después sigue sin poder tocarse, no hay fotos ni vídeos en las ubicaciones |
-| La presentación muestra «No hay fotos ni vídeos para mostrar. Toque la pantalla y vuelva a elegir las ubicaciones desde «Ajustes»» | Se eliminaron las fotos y vídeos, se sacó la tarjeta SD, o ninguno se puede leer o reproducir. Toque la pantalla, elija «Ajustes» en el menú y compruebe el número de fotos |
+| La presentación muestra «No hay fotos ni vídeos para mostrar. Toque la pantalla y vuelva a elegir las carpetas desde «Ajustes»» | Se eliminaron las fotos y vídeos, se sacó la tarjeta SD, o ninguno se puede leer o reproducir. Toque la pantalla, elija «Ajustes» en el menú y compruebe el número de fotos |
 | La pantalla de ajustes muestra «No se puede contar porque el NAS no está accesible. Compruebe la alimentación del NAS y el Wi-Fi» | Las fotos y vídeos solo están en un NAS y no se puede acceder a él. Compruebe la alimentación del NAS y el Wi-Fi y vuelva a abrir la pantalla de ajustes para contar (no hace falta volver a elegir las ubicaciones) |
 | Aparece «(no accesible)» después del nombre del NAS | El NAS está apagado, el dispositivo no está en el Wi-Fi de casa o se cambió la contraseña del NAS. Compruebe la alimentación y el Wi-Fi y toque el nombre (para volver a leerlo). Si cambió la contraseña, mantenga pulsado el nombre y elija «Cambiar nombre de usuario y contraseña» |
-| La presentación muestra «No se puede acceder al NAS. Compruebe la alimentación del NAS y el Wi-Fi. Las fotos aparecerán en cuanto esté accesible» | El NAS está apagado o en reposo, o el dispositivo no está en el Wi-Fi de casa. Cuando la alimentación y el Wi-Fi estén bien, empieza en menos de un minuto. **Si aparece aunque la alimentación y el Wi-Fi estén bien**, se cambió el nombre de una carpeta de ubicación del NAS o se eliminó, o se cambió la contraseña del NAS. Toque la pantalla, elija «Ajustes» y vuelva a elegir las ubicaciones en la pantalla del árbol (para la contraseña, mantenga pulsado el nombre del NAS y elija «Cambiar nombre de usuario y contraseña»; para una carpeta, toque «Quitar» en el NAS y vuelva a añadirlo) |
+| La presentación muestra «No se puede acceder al NAS. Compruebe la alimentación del NAS y el Wi-Fi. Las fotos aparecerán en cuanto esté accesible» | El NAS está apagado o en reposo, o el dispositivo no está en el Wi-Fi de casa. Cuando la alimentación y el Wi-Fi estén bien, empieza en menos de un minuto. **Si aparece aunque la alimentación y el Wi-Fi estén bien**, se cambió el nombre de una carpeta de ubicación del NAS o se eliminó, o se cambió la contraseña del NAS. Toque la pantalla, elija «Ajustes» y vuelva a elegir las carpetas de fotos y vídeos en la pantalla del árbol (para la contraseña, mantenga pulsado el nombre del NAS y elija «Cambiar nombre de usuario y contraseña»; para una carpeta, toque «Quitar» en el NAS y vuelva a añadirlo) |
 | Las fotos del NAS dejan de aparecer en la presentación (solo aparecen las del dispositivo) | No se puede acceder al NAS (igual que en la fila anterior). En cuanto esté accesible, sus fotos se muestran desde la siguiente vuelta |
 | La pantalla se pone negra unos 20 segundos en un vídeo del NAS y luego pasa al siguiente | La lectura desde el NAS es demasiado lenta y la reproducción no empieza. En dispositivos antiguos por Wi-Fi, los vídeos grandes (4K, etc.) pueden no leerse a tiempo. Redúzcalos (mp4 H.264 en Full HD o menos) o quítelos de las ubicaciones. Si los vídeos del dispositivo se reproducen pero los del NAS no, compruebe también que se puede acceder al NAS (filas anteriores) |
 | Algunas fotos no se muestran | Las fotos dañadas y las de otros formatos (§1) se omiten. Compruebe que se abren en un ordenador |
